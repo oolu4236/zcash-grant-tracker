@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-06T12:25:29.996316+00:00",
+  "generated_at": "2026-11-09T19:43:18.244881+00:00",
   "period": "weekly",
   "delivery_metrics": {
     "total_grants": 218,
@@ -10,34 +10,38 @@
       "keyholder_veto": 1
     },
     "total_milestones": 913,
-    "paid_milestones": 738,
-    "milestone_delivery_rate": 80.8,
+    "paid_milestones": 739,
+    "milestone_delivery_rate": 80.9,
     "total_usd_committed": 31613745.06,
-    "total_zec_disbursed": 406707.55,
+    "total_zec_disbursed": 406710.95,
     "category_breakdown": {
       "Community": {
         "count": 42,
         "usd": 2076641.19
       },
+      "Non-Wallet Applications": {
+        "count": 18,
+        "usd": 1660461
+      },
       "Education": {
         "count": 16,
         "usd": 995526.4299999999
       },
-      "Non-Wallet Applications": {
-        "count": 18,
-        "usd": 1660461
+      "Security": {
+        "count": 2,
+        "usd": 29425
       },
       "Event Sponsorship": {
         "count": 16,
         "usd": 430395.23
       },
-      "Infrastructure": {
-        "count": 38,
-        "usd": 7210196.180000001
-      },
       "Research & Development": {
         "count": 19,
         "usd": 6508582.01
+      },
+      "Infrastructure": {
+        "count": 38,
+        "usd": 7210196.180000001
       },
       "Wallets": {
         "count": 22,
@@ -50,10 +54,6 @@
       "Integration": {
         "count": 19,
         "usd": 2888313
-      },
-      "Security": {
-        "count": 2,
-        "usd": 29425
       },
       "Dedicated Resource": {
         "count": 7,
@@ -154,7 +154,7 @@
         "milestones": 4,
         "milestones_paid": 2,
         "last_paid": "2025-03-21",
-        "days_since_payment": 595,
+        "days_since_payment": 598,
         "completion_pct": 50.0
       },
       {
@@ -164,7 +164,7 @@
         "milestones": 7,
         "milestones_paid": 5,
         "last_paid": "2026-04-08",
-        "days_since_payment": 212,
+        "days_since_payment": 215,
         "completion_pct": 71.4
       },
       {
@@ -174,7 +174,7 @@
         "milestones": 3,
         "milestones_paid": 2,
         "last_paid": "2026-04-21",
-        "days_since_payment": 199,
+        "days_since_payment": 202,
         "completion_pct": 66.7
       },
       {
@@ -184,7 +184,7 @@
         "milestones": 3,
         "milestones_paid": 2,
         "last_paid": "2026-05-20",
-        "days_since_payment": 170,
+        "days_since_payment": 173,
         "completion_pct": 66.7
       },
       {
@@ -194,7 +194,7 @@
         "milestones": 4,
         "milestones_paid": 1,
         "last_paid": "2026-05-28",
-        "days_since_payment": 162,
+        "days_since_payment": 165,
         "completion_pct": 25.0
       },
       {
@@ -204,7 +204,7 @@
         "milestones": 10,
         "milestones_paid": 1,
         "last_paid": "2026-06-22",
-        "days_since_payment": 137,
+        "days_since_payment": 140,
         "completion_pct": 10.0
       },
       {
@@ -214,13 +214,13 @@
         "milestones": 6,
         "milestones_paid": 4,
         "last_paid": "2026-07-23",
-        "days_since_payment": 106,
+        "days_since_payment": 109,
         "completion_pct": 66.7
       }
     ]
   },
   "recent_payments": {
-    "count": 65,
+    "count": 49,
     "period_days": 30,
     "payments": [
       {
@@ -229,24 +229,6 @@
         "type": "grant_milestone",
         "milestone": "10",
         "amount_usd": 21833,
-        "paid_date": "2026-11-05",
-        "category": "Community"
-      },
-      {
-        "recipient": "Hanh",
-        "project": "Maintenance and Improvements to Coin Voting",
-        "type": "grant_milestone",
-        "milestone": "10",
-        "amount_usd": 26000,
-        "paid_date": "2026-11-05",
-        "category": "Non-Wallet Applications"
-      },
-      {
-        "recipient": "ZK AV Club",
-        "project": "Zcash Community Media Infrastructure & Support | Zk Av Club 2026",
-        "type": "grant_milestone",
-        "milestone": "10",
-        "amount_usd": 15383.33,
         "paid_date": "2026-11-05",
         "category": "Community"
       },
@@ -260,13 +242,22 @@
         "category": "Education"
       },
       {
-        "recipient": "Zcash Espa\u00f1ol",
-        "project": "Zcash Global en Espa\u00f1ol 2026",
+        "recipient": "ZK AV Club",
+        "project": "Zcash Community Media Infrastructure & Support | Zk Av Club 2026",
         "type": "grant_milestone",
         "milestone": "10",
-        "amount_usd": 8925,
+        "amount_usd": 15383.33,
         "paid_date": "2026-11-05",
         "category": "Community"
+      },
+      {
+        "recipient": "Hanh",
+        "project": "Maintenance and Improvements to Coin Voting",
+        "type": "grant_milestone",
+        "milestone": "10",
+        "amount_usd": 26000,
+        "paid_date": "2026-11-05",
+        "category": "Non-Wallet Applications"
       },
       {
         "recipient": "Zcash Brazil",
@@ -274,6 +265,15 @@
         "type": "grant_milestone",
         "milestone": "Event Reimbursement",
         "amount_usd": 2999,
+        "paid_date": "2026-11-05",
+        "category": "Community"
+      },
+      {
+        "recipient": "Zcash Espa\u00f1ol",
+        "project": "Zcash Global en Espa\u00f1ol 2026",
+        "type": "grant_milestone",
+        "milestone": "10",
+        "amount_usd": 8925,
         "paid_date": "2026-11-05",
         "category": "Community"
       },
@@ -305,6 +305,15 @@
         "category": "Community"
       },
       {
+        "recipient": "readymouse",
+        "project": "ZECsy Community Building: 12 Months of Zcash on the Ground [Revised]",
+        "type": "grant_milestone",
+        "milestone": "2",
+        "amount_usd": 45833,
+        "paid_date": "2026-11-01",
+        "category": "Community"
+      },
+      {
         "recipient": "ZcashArabia",
         "project": "Zcash Arabia (August to December 2026)",
         "type": "grant_milestone",
@@ -314,13 +323,13 @@
         "category": "Education"
       },
       {
-        "recipient": "readymouse",
-        "project": "ZECsy Community Building: 12 Months of Zcash on the Ground [Revised]",
+        "recipient": "ZcashMe, Inc.",
+        "project": "Zcash Network School Kazakhstan",
         "type": "grant_milestone",
-        "milestone": "2",
-        "amount_usd": 45833,
+        "milestone": "1",
+        "amount_usd": 4285,
         "paid_date": "2026-11-01",
-        "category": "Community"
+        "category": "Security"
       },
       {
         "recipient": "Chidi Olisa",
@@ -332,7 +341,7 @@
         "category": "Community"
       },
       {
-        "recipient": "PGP for Crypto (Paul Brigner)",
+        "recipient": "Artkor",
         "project": "",
         "type": "monthly",
         "milestone": "",
@@ -341,7 +350,7 @@
         "category": ""
       },
       {
-        "recipient": "Artkor",
+        "recipient": "Zerodartz",
         "project": "",
         "type": "monthly",
         "milestone": "",
@@ -368,11 +377,20 @@
         "category": ""
       },
       {
-        "recipient": "Zerodartz",
+        "recipient": "PGP for Crypto (Paul Brigner)",
         "project": "",
         "type": "monthly",
         "milestone": "",
         "amount_usd": 14049.47,
+        "paid_date": "2026-10-30",
+        "category": ""
+      },
+      {
+        "recipient": "FPF",
+        "project": "",
+        "type": "reimbursement",
+        "milestone": "",
+        "amount_usd": 15235.54,
         "paid_date": "2026-10-30",
         "category": ""
       },
@@ -384,24 +402,6 @@
         "amount_usd": 749.95,
         "paid_date": "2026-10-23",
         "category": ""
-      },
-      {
-        "recipient": "BlockivIA",
-        "project": "Zcash Privacy & Adoption in Two Bolivian Universities by BlockivIA",
-        "type": "grant_milestone",
-        "milestone": "Startup Funding",
-        "amount_usd": 750,
-        "paid_date": "2026-10-23",
-        "category": "Education"
-      },
-      {
-        "recipient": "Zcash East Africa Community",
-        "project": "Zcash East Africa @ Africa Blockchain Festival 2026",
-        "type": "grant_milestone",
-        "milestone": "1",
-        "amount_usd": 1240,
-        "paid_date": "2026-10-22",
-        "category": "Event Sponsorship"
       }
     ]
   },
@@ -499,22 +499,23 @@
   ],
   "meeting_activity": {
     "meetings_analyzed": 10,
-    "total_views": 3059,
-    "avg_views": 305.9,
+    "total_views": 3154,
+    "avg_views": 315.4,
     "total_replies": 14,
     "total_decisions_extracted": 262,
     "most_recent": "Zcash Community Grants Meeting Minutes 10/23/2026",
     "most_recent_date": "10/23/2026"
   },
   "github_issue_stats": {
-    "total_issues": 96,
+    "total_issues": 97,
     "status_breakdown": {
-      "unknown": 14,
-      "under_review": 40,
-      "process_failure": 11,
-      "declined": 26,
+      "unknown": 11,
+      "under_review": 41,
+      "process_failure": 13,
+      "approved": 3,
+      "withdrawn": 1,
+      "declined": 24,
       "started": 3,
-      "approved": 1,
       "complete": 1
     }
   }
