@@ -1,23 +1,31 @@
 {
-  "generated_at": "2026-11-09T19:43:18.244881+00:00",
+  "generated_at": "2026-11-16T19:30:06.459453+00:00",
   "period": "weekly",
   "delivery_metrics": {
-    "total_grants": 218,
+    "total_grants": 220,
     "status_breakdown": {
-      "open": 35,
+      "open": 37,
       "completed": 166,
       "cancelled": 16,
       "keyholder_veto": 1
     },
-    "total_milestones": 913,
-    "paid_milestones": 739,
+    "total_milestones": 917,
+    "paid_milestones": 742,
     "milestone_delivery_rate": 80.9,
-    "total_usd_committed": 31613745.06,
-    "total_zec_disbursed": 406710.95,
+    "total_usd_committed": 31635245.06,
+    "total_zec_disbursed": 406733.99,
     "category_breakdown": {
+      "Infrastructure": {
+        "count": 40,
+        "usd": 7231696.180000001
+      },
       "Community": {
         "count": 42,
         "usd": 2076641.19
+      },
+      "Integration": {
+        "count": 19,
+        "usd": 2888313
       },
       "Non-Wallet Applications": {
         "count": 18,
@@ -39,21 +47,13 @@
         "count": 19,
         "usd": 6508582.01
       },
-      "Infrastructure": {
-        "count": 38,
-        "usd": 7210196.180000001
-      },
-      "Wallets": {
-        "count": 22,
-        "usd": 3172250
-      },
       "Media": {
         "count": 11,
         "usd": 1191276
       },
-      "Integration": {
-        "count": 19,
-        "usd": 2888313
+      "Wallets": {
+        "count": 22,
+        "usd": 3172250
       },
       "Dedicated Resource": {
         "count": 7,
@@ -78,9 +78,42 @@
     }
   },
   "stalled_grants": {
-    "count": 13,
+    "count": 14,
     "threshold_days": 60,
     "grants": [
+      {
+        "grant": "Konclave: taking the viewing key off the coordinator",
+        "grantee": "DeegaLabs",
+        "usd": 18000,
+        "milestones": 3,
+        "milestones_paid": 0,
+        "last_paid": null,
+        "days_since_payment": null,
+        "completion_pct": 0,
+        "note": "approved but never paid"
+      },
+      {
+        "grant": "Colosseum | Crypto World's Fair | Zcash Track",
+        "grantee": "Colosseum",
+        "usd": 150000,
+        "milestones": 1,
+        "milestones_paid": 0,
+        "last_paid": null,
+        "days_since_payment": null,
+        "completion_pct": 0,
+        "note": "approved but never paid"
+      },
+      {
+        "grant": "Zcash Shielded support in Ledger Wallet and Ledger devices",
+        "grantee": "Ledger",
+        "usd": 300000,
+        "milestones": 1,
+        "milestones_paid": 0,
+        "last_paid": null,
+        "days_since_payment": null,
+        "completion_pct": 0,
+        "note": "approved but never paid"
+      },
       {
         "grant": "24 Videos @zkMarketer",
         "grantee": "Connaugh",
@@ -93,9 +126,9 @@
         "note": "approved but never paid"
       },
       {
-        "grant": "Zcash Shielded support in Ledger Wallet and Ledger devices",
-        "grantee": "Ledger",
-        "usd": 300000,
+        "grant": "Upstream enhancements to librustzcash",
+        "grantee": "ChainSafe",
+        "usd": 16800,
         "milestones": 1,
         "milestones_paid": 0,
         "last_paid": null,
@@ -115,32 +148,10 @@
         "note": "approved but never paid"
       },
       {
-        "grant": "Upstream enhancements to librustzcash",
-        "grantee": "ChainSafe",
-        "usd": 16800,
+        "grant": "Block explorer + Testnet infrastructure 2026-27",
+        "grantee": "Cacho",
+        "usd": 5000,
         "milestones": 1,
-        "milestones_paid": 0,
-        "last_paid": null,
-        "days_since_payment": null,
-        "completion_pct": 0,
-        "note": "approved but never paid"
-      },
-      {
-        "grant": "Colosseum | Crypto World's Fair | Zcash Track",
-        "grantee": "Colosseum",
-        "usd": 150000,
-        "milestones": 1,
-        "milestones_paid": 0,
-        "last_paid": null,
-        "days_since_payment": null,
-        "completion_pct": 0,
-        "note": "approved but never paid"
-      },
-      {
-        "grant": "Konclave: taking the viewing key off the coordinator",
-        "grantee": "DeegaLabs",
-        "usd": 18000,
-        "milestones": 3,
         "milestones_paid": 0,
         "last_paid": null,
         "days_since_payment": null,
@@ -154,7 +165,7 @@
         "milestones": 4,
         "milestones_paid": 2,
         "last_paid": "2025-03-21",
-        "days_since_payment": 598,
+        "days_since_payment": 605,
         "completion_pct": 50.0
       },
       {
@@ -164,7 +175,7 @@
         "milestones": 7,
         "milestones_paid": 5,
         "last_paid": "2026-04-08",
-        "days_since_payment": 215,
+        "days_since_payment": 222,
         "completion_pct": 71.4
       },
       {
@@ -174,7 +185,7 @@
         "milestones": 3,
         "milestones_paid": 2,
         "last_paid": "2026-04-21",
-        "days_since_payment": 202,
+        "days_since_payment": 209,
         "completion_pct": 66.7
       },
       {
@@ -184,7 +195,7 @@
         "milestones": 3,
         "milestones_paid": 2,
         "last_paid": "2026-05-20",
-        "days_since_payment": 173,
+        "days_since_payment": 180,
         "completion_pct": 66.7
       },
       {
@@ -194,7 +205,7 @@
         "milestones": 4,
         "milestones_paid": 1,
         "last_paid": "2026-05-28",
-        "days_since_payment": 165,
+        "days_since_payment": 172,
         "completion_pct": 25.0
       },
       {
@@ -204,7 +215,7 @@
         "milestones": 10,
         "milestones_paid": 1,
         "last_paid": "2026-06-22",
-        "days_since_payment": 140,
+        "days_since_payment": 147,
         "completion_pct": 10.0
       },
       {
@@ -214,15 +225,51 @@
         "milestones": 6,
         "milestones_paid": 4,
         "last_paid": "2026-07-23",
-        "days_since_payment": 109,
+        "days_since_payment": 116,
         "completion_pct": 66.7
       }
     ]
   },
   "recent_payments": {
-    "count": 49,
+    "count": 28,
     "period_days": 30,
     "payments": [
+      {
+        "recipient": "OpenPGP Wallet",
+        "project": "Interoperable FROST co-signing for shielded ZEC: open specs and a reference implementation",
+        "type": "grant_milestone",
+        "milestone": "1",
+        "amount_usd": 9000,
+        "paid_date": "2026-11-12",
+        "category": "Infrastructure"
+      },
+      {
+        "recipient": "ZcashGH",
+        "project": "Zcash Ghana (October 2026 - December 2026)",
+        "type": "grant_milestone",
+        "milestone": "2",
+        "amount_usd": 4200,
+        "paid_date": "2026-11-12",
+        "category": "Community"
+      },
+      {
+        "recipient": "0xramp Labs",
+        "project": "0xramp: ZEC payments and wallet integrations",
+        "type": "grant_milestone",
+        "milestone": "1",
+        "amount_usd": 9375,
+        "paid_date": "2026-11-10",
+        "category": "Integration"
+      },
+      {
+        "recipient": "FPF",
+        "project": "",
+        "type": "reimbursement",
+        "milestone": "",
+        "amount_usd": 12625,
+        "paid_date": "2026-11-09",
+        "category": ""
+      },
       {
         "recipient": "Zcash Brazil",
         "project": "Zcash Brazil 2026",
@@ -233,20 +280,11 @@
         "category": "Community"
       },
       {
-        "recipient": "ZecHub",
-        "project": "ZecHub 2026",
+        "recipient": "Zcash Espa\u00f1ol",
+        "project": "Zcash Global en Espa\u00f1ol 2026",
         "type": "grant_milestone",
         "milestone": "10",
-        "amount_usd": 31360,
-        "paid_date": "2026-11-05",
-        "category": "Education"
-      },
-      {
-        "recipient": "ZK AV Club",
-        "project": "Zcash Community Media Infrastructure & Support | Zk Av Club 2026",
-        "type": "grant_milestone",
-        "milestone": "10",
-        "amount_usd": 15383.33,
+        "amount_usd": 8925,
         "paid_date": "2026-11-05",
         "category": "Community"
       },
@@ -269,13 +307,22 @@
         "category": "Community"
       },
       {
-        "recipient": "Zcash Espa\u00f1ol",
-        "project": "Zcash Global en Espa\u00f1ol 2026",
+        "recipient": "ZK AV Club",
+        "project": "Zcash Community Media Infrastructure & Support | Zk Av Club 2026",
         "type": "grant_milestone",
         "milestone": "10",
-        "amount_usd": 8925,
+        "amount_usd": 15383.33,
         "paid_date": "2026-11-05",
         "category": "Community"
+      },
+      {
+        "recipient": "ZecHub",
+        "project": "ZecHub 2026",
+        "type": "grant_milestone",
+        "milestone": "10",
+        "amount_usd": 31360,
+        "paid_date": "2026-11-05",
+        "category": "Education"
       },
       {
         "recipient": "Zellic",
@@ -314,15 +361,6 @@
         "category": "Community"
       },
       {
-        "recipient": "ZcashArabia",
-        "project": "Zcash Arabia (August to December 2026)",
-        "type": "grant_milestone",
-        "milestone": "3",
-        "amount_usd": 4000,
-        "paid_date": "2026-11-01",
-        "category": "Education"
-      },
-      {
         "recipient": "ZcashMe, Inc.",
         "project": "Zcash Network School Kazakhstan",
         "type": "grant_milestone",
@@ -332,6 +370,15 @@
         "category": "Security"
       },
       {
+        "recipient": "ZcashArabia",
+        "project": "Zcash Arabia (August to December 2026)",
+        "type": "grant_milestone",
+        "milestone": "3",
+        "amount_usd": 4000,
+        "paid_date": "2026-11-01",
+        "category": "Education"
+      },
+      {
         "recipient": "Chidi Olisa",
         "project": "Arborist Call Meeting Notes",
         "type": "ic_payment",
@@ -339,15 +386,6 @@
         "amount_usd": 600,
         "paid_date": "2026-10-31",
         "category": "Community"
-      },
-      {
-        "recipient": "Artkor",
-        "project": "",
-        "type": "monthly",
-        "milestone": "",
-        "amount_usd": 14049.47,
-        "paid_date": "2026-10-30",
-        "category": ""
       },
       {
         "recipient": "Zerodartz",
@@ -374,33 +412,6 @@
         "milestone": "",
         "amount_usd": 14049.47,
         "paid_date": "2026-10-30",
-        "category": ""
-      },
-      {
-        "recipient": "PGP for Crypto (Paul Brigner)",
-        "project": "",
-        "type": "monthly",
-        "milestone": "",
-        "amount_usd": 14049.47,
-        "paid_date": "2026-10-30",
-        "category": ""
-      },
-      {
-        "recipient": "FPF",
-        "project": "",
-        "type": "reimbursement",
-        "milestone": "",
-        "amount_usd": 15235.54,
-        "paid_date": "2026-10-30",
-        "category": ""
-      },
-      {
-        "recipient": "Zerodartz",
-        "project": "",
-        "type": "reimbursement",
-        "milestone": "",
-        "amount_usd": 749.95,
-        "paid_date": "2026-10-23",
         "category": ""
       }
     ]
@@ -499,24 +510,23 @@
   ],
   "meeting_activity": {
     "meetings_analyzed": 10,
-    "total_views": 3154,
-    "avg_views": 315.4,
+    "total_views": 3222,
+    "avg_views": 322.2,
     "total_replies": 14,
-    "total_decisions_extracted": 262,
-    "most_recent": "Zcash Community Grants Meeting Minutes 10/23/2026",
-    "most_recent_date": "10/23/2026"
+    "total_decisions_extracted": 291,
+    "most_recent": "Zcash Community Grants Meeting Minutes 11/9/2026",
+    "most_recent_date": "11/9/2026"
   },
   "github_issue_stats": {
     "total_issues": 97,
     "status_breakdown": {
+      "under_review": 28,
       "unknown": 11,
-      "under_review": 41,
-      "process_failure": 13,
+      "process_failure": 12,
+      "declined": 41,
       "approved": 3,
       "withdrawn": 1,
-      "declined": 24,
-      "started": 3,
-      "complete": 1
+      "started": 1
     }
   }
 }

@@ -1,4 +1,4 @@
-## 📊 Zcash Grant Health Report — Week of November 09, 2026
+## 📊 Zcash Grant Health Report — Week of November 16, 2026
 
 *Automated accountability tracking for ZCG and CDRGP grants. All data sourced from [OpenZcash](https://openzcash.org/zcg), [GitHub](https://github.com/ZcashCommunityGrants/zcashcommunitygrants), and [ZCG meeting minutes](https://forum.zcashcommunity.com/c/grants/zomg-updates/34).*
 
@@ -8,20 +8,20 @@
 
 | Metric | Value |
 |---|---|
-| Total grants tracked | 218 |
+| Total grants tracked | 220 |
 | Total USD committed | $31.6M |
-| Total ZEC disbursed | 406,711 ZEC |
+| Total ZEC disbursed | 406,734 ZEC |
 | Milestone delivery rate | 80.9% |
-| Milestones paid / total | 739 / 913 |
-| Stalled grants (>60 days) | 13 |
-| Payments last 30 days | 49 |
+| Milestones paid / total | 742 / 917 |
+| Stalled grants (>60 days) | 14 |
+| Payments last 30 days | 28 |
 
 ### Grant Status Breakdown
 
 | Status | Count |
 |---|---|
 | completed | 166 |
-| open | 35 |
+| open | 37 |
 | cancelled | 16 |
 | keyholder_veto | 1 |
 
@@ -29,7 +29,7 @@
 
 | Category | Grants | USD Committed |
 |---|---|---|
-| Infrastructure | 38 | $7.2M |
+| Infrastructure | 40 | $7.2M |
 | Research & Development | 19 | $6.5M |
 | Wallets | 22 | $3.2M |
 | Zcash Protocol Extension | 4 | $3.1M |
@@ -51,39 +51,40 @@
 
 | Grant | Grantee | Committed | Progress | Last Payment | Days Silent |
 |---|---|---|---|---|---|
-| 24 Videos @zkMarketer | Connaugh | $60,000 | 0% (0/3) | None | never paid (approved but never paid) |
-| Zcash Shielded support in Ledger Wallet and L | Ledger | $300,000 | 0% (0/1) | None | never paid (approved but never paid) |
-| Constant-Time Hardening and Explicit Timing S | Eryx | $10,000 | 0% (0/2) | None | never paid (approved but never paid) |
-| Upstream enhancements to librustzcash | ChainSafe | $16,800 | 0% (0/1) | None | never paid (approved but never paid) |
-| Colosseum | Crypto World's Fair | Zcash Track | Colosseum | $150,000 | 0% (0/1) | None | never paid (approved but never paid) |
 | Konclave: taking the viewing key off the coor | DeegaLabs | $18,000 | 0% (0/3) | None | never paid (approved but never paid) |
-| The Nym mixnet for Network Privacy for Zcash | Nym Technologies | $150,000 | 50.0% (2/4) | 2025-03-21 | 598 |
-| Zcash-Avalanche Elastic Subnet Bridge | RedDev | $210,433 | 71.4% (5/7) | 2026-04-08 | 215 |
-| Bootstrapped and deterministic builds a la St | Distrust.co | $48,000 | 66.7% (2/3) | 2026-04-21 | 202 |
-| Zaino Completion | Zingo Labs | $151,240 | 66.7% (2/3) | 2026-05-20 | 173 |
-| OneKey Zcash Hardware Support with Unified Wa | OneKey | $45,000 | 25.0% (1/4) | 2026-05-28 | 165 |
-| Feature Branch Testnet and Compatible Develop | QEDIT | $455,000 | 10.0% (1/10) | 2026-06-22 | 140 |
-| CipherScan | CipherScan | $73,500 | 66.7% (4/6) | 2026-07-23 | 109 |
+| Colosseum | Crypto World's Fair | Zcash Track | Colosseum | $150,000 | 0% (0/1) | None | never paid (approved but never paid) |
+| Zcash Shielded support in Ledger Wallet and L | Ledger | $300,000 | 0% (0/1) | None | never paid (approved but never paid) |
+| 24 Videos @zkMarketer | Connaugh | $60,000 | 0% (0/3) | None | never paid (approved but never paid) |
+| Upstream enhancements to librustzcash | ChainSafe | $16,800 | 0% (0/1) | None | never paid (approved but never paid) |
+| Constant-Time Hardening and Explicit Timing S | Eryx | $10,000 | 0% (0/2) | None | never paid (approved but never paid) |
+| Block explorer + Testnet infrastructure 2026- | Cacho | $5,000 | 0% (0/1) | None | never paid (approved but never paid) |
+| The Nym mixnet for Network Privacy for Zcash | Nym Technologies | $150,000 | 50.0% (2/4) | 2025-03-21 | 605 |
+| Zcash-Avalanche Elastic Subnet Bridge | RedDev | $210,433 | 71.4% (5/7) | 2026-04-08 | 222 |
+| Bootstrapped and deterministic builds a la St | Distrust.co | $48,000 | 66.7% (2/3) | 2026-04-21 | 209 |
+| Zaino Completion | Zingo Labs | $151,240 | 66.7% (2/3) | 2026-05-20 | 180 |
+| OneKey Zcash Hardware Support with Unified Wa | OneKey | $45,000 | 25.0% (1/4) | 2026-05-28 | 172 |
+| Feature Branch Testnet and Compatible Develop | QEDIT | $455,000 | 10.0% (1/10) | 2026-06-22 | 147 |
+| CipherScan | CipherScan | $73,500 | 66.7% (4/6) | 2026-07-23 | 116 |
 
 ### 💰 Recent Payments (Last 30 Days)
 
 | Project | Recipient | Type | Amount | Date |
 |---|---|---|---|---|
+| Interoperable FROST co-signing for  | OpenPGP Wallet | grant_milestone | $9,000 | 2026-11-12 |
+| Zcash Ghana (October 2026 - Decembe | ZcashGH | grant_milestone | $4,200 | 2026-11-12 |
+| 0xramp: ZEC payments and wallet int | 0xramp Labs | grant_milestone | $9,375 | 2026-11-10 |
+|  | FPF | reimbursement | $12,625 | 2026-11-09 |
 | Zcash Brazil 2026 | Zcash Brazil | grant_milestone | $21,833 | 2026-11-05 |
-| ZecHub 2026 | ZecHub | grant_milestone | $31,360 | 2026-11-05 |
-| Zcash Community Media Infrastructur | ZK AV Club | grant_milestone | $15,383 | 2026-11-05 |
+| Zcash Global en Español 2026 | Zcash Español | grant_milestone | $8,925 | 2026-11-05 |
 | Maintenance and Improvements to Coi | Hanh | grant_milestone | $26,000 | 2026-11-05 |
 | Zcash Brazil 2026 | Zcash Brazil | grant_milestone | $2,999 | 2026-11-05 |
-| Zcash Global en Español 2026 | Zcash Español | grant_milestone | $8,925 | 2026-11-05 |
+| Zcash Community Media Infrastructur | ZK AV Club | grant_milestone | $15,383 | 2026-11-05 |
+| ZecHub 2026 | ZecHub | grant_milestone | $31,360 | 2026-11-05 |
 |  | Zellic | tool_credit_service | $20,000 | 2026-11-02 |
 | Defi Strategist | Rigved | ic_payment | $9,704 | 2026-11-02 |
 | Zcash Nigeria 2026 | Zcash Nigeria | grant_milestone | $5,300 | 2026-11-02 |
 | ZECsy Community Building: 12 Months | readymouse | grant_milestone | $45,833 | 2026-11-01 |
-| Zcash Arabia (August to December 20 | ZcashArabia | grant_milestone | $4,000 | 2026-11-01 |
 | Zcash Network School Kazakhstan | ZcashMe, Inc. | grant_milestone | $4,285 | 2026-11-01 |
-| Arborist Call Meeting Notes | Chidi Olisa | ic_payment | $600 | 2026-10-31 |
-|  | Artkor | monthly | $14,049 | 2026-10-30 |
-|  | Zerodartz | monthly | $14,049 | 2026-10-30 |
 | *...and 5 more* | | | | |
 
 ### 🏆 Top 10 Grant Recipients (All Time)
@@ -104,9 +105,9 @@
 ### 📋 Recent ZCG Meeting Activity
 
 - Meetings analyzed: 10
-- Average views per minutes post: 315.4
+- Average views per minutes post: 322.2
 - Total community replies: 14
-- Most recent: Zcash Community Grants Meeting Minutes 10/23/2026
+- Most recent: Zcash Community Grants Meeting Minutes 11/9/2026
 
 ---
 
