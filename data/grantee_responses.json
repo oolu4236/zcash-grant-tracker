@@ -1,0 +1,5 @@
+{
+  "_description": "Grantee-provided context for grants flagged as stalled. Keyed by grantee name (matching grant_health.json). Added manually when grantees respond to the weekly report on the forum or via direct communication. Each entry includes the response text, date received, and source.",
+  "_instructions": "To add a response: use the grantee name exactly as it appears in the stalled grants table. Set 'active' to true if the response indicates ongoing work. Set 'reviewed' date when the response was verified.",
+  "responses": {}
+}

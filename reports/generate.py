@@ -14,6 +14,16 @@ def load_health_data(path="data/grant_health.json"):
         return json.load(f)
 
 
+def load_grantee_responses(path="data/grantee_responses.json"):
+    """Load grantee-provided context for stalled grants."""
+    try:
+        with open(path) as f:
+            data = json.load(f)
+        return data.get("responses", {})
+    except (FileNotFoundError, json.JSONDecodeError):
+        return {}
+
+
 def format_currency(amount):
     """Format USD amount."""
     if amount is None:
@@ -85,22 +95,29 @@ def generate_markdown_report(health):
 
     # Stalled grants
     stalled_grants = stalled.get("grants", [])
+    grantee_responses = load_grantee_responses()
     if stalled_grants:
         lines.append("### ⚠️ Stalled Grants")
         lines.append("")
-        lines.append(f"*Grants with no milestone payment in 60+ days that are not yet complete.*")
+        lines.append(f"*Grants with no milestone payment in 60+ days that are not yet complete. "
+                      f"\"Days silent\" measures payment gaps, not productivity — "
+                      f"active development may be happening. "
+                      f"Grantee context is included where provided.*")
         lines.append("")
-        lines.append("| Grant | Grantee | Committed | Progress | Last Payment | Days Silent |")
+        lines.append("| Grant | Grantee | Committed | Progress | Days Silent | Grantee Response |")
         lines.append("|---|---|---|---|---|---|")
         for g in stalled_grants:
             days = g.get("days_since_payment")
             days_str = f"{days}" if days else "never paid"
             note = f" ({g['note']})" if g.get("note") else ""
+            # Check for grantee response
+            response = grantee_responses.get(g["grantee"], {})
+            response_text = response.get("summary", "—")
             lines.append(
                 f"| {g['grant'][:45]} | {g['grantee']} | "
                 f"{format_currency(g['usd'])} | {g['completion_pct']}% "
                 f"({g['milestones_paid']}/{g['milestones']}) | "
-                f"{g.get('last_paid', 'N/A')} | {days_str}{note} |"
+                f"{days_str}{note} | {response_text} |"
             )
         lines.append("")
 
