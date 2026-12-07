@@ -1,16 +1,311 @@
 {
-  "scraped_at": "2026-11-30T22:20:17.650852+00:00",
+  "scraped_at": "2026-12-07T22:43:38.284645+00:00",
   "total_minutes": 10,
   "minutes": [
+    {
+      "topic_id": 59204,
+      "title": "Zcash Community Grants Meeting Minutes 11/9/2026",
+      "meeting_date": "11/9/2026",
+      "created_at": "2026-11-11T14:03:07.542Z",
+      "url": "https://forum.zcashcommunity.com/t/zcash-community-grants-meeting-minutes-11-9-2026/59204",
+      "views": 353,
+      "reply_count": 2,
+      "like_count": 6,
+      "grants_discussed": [
+        {
+          "decision": "approved",
+          "yes_votes": null,
+          "no_votes": null,
+          "context": "FROST co-signing for shielded ZEC: open specs and a reference implementation</a></p>\n</li>\n<li>\n<p>Approved</p>\n</li>\n<li>\n<p><a href=\"https://forum.zcashcom"
+        },
+        {
+          "decision": "declined",
+          "yes_votes": null,
+          "no_votes": null,
+          "context": "ash-zip-311/58332\">zreceipt: payment disclosures for shielded Zcash (ZIP 311)</a></p>\n</li>\n<li>\n<p>Declined</p>\n</li>\n<li>\n<p><a href=\"https://forum.zcashcom"
+        },
+        {
+          "decision": "declined",
+          "yes_votes": null,
+          "no_votes": null,
+          "context": "\">Pasta GLV Scalar Split Assurance: Source-Linked Proofs for Pallas and Vesta</a></p>\n</li>\n<li>\n<p>Declined</p>\n</li>\n<li>\n<p><a href=\"https://forum.zcashcom"
+        },
+        {
+          "decision": "declined",
+          "yes_votes": null,
+          "no_votes": null,
+          "context": "h/58393/2\">Develop a Go interface to state-of-the-art Zcash light-wallet tech</a></p>\n</li>\n<li>\n<p>Declined</p>\n</li>\n<li>\n<p><a href=\"https://forum.zcashcom"
+        },
+        {
+          "decision": "declined",
+          "yes_votes": null,
+          "no_votes": null,
+          "context": "ish/58405\">Zash: free, open-source Zcash education bot and channel in Spanish</a></p>\n</li>\n<li>\n<p>Declined</p>\n</li>\n<li>\n<p><a href=\"https://forum.zcashcom"
+        },
+        {
+          "decision": "declined",
+          "yes_votes": null,
+          "no_votes": null,
+          "context": "f of the GLV recoding and ladder in pasta_curves (part 3 of pasta_curves#174)</a></p>\n</li>\n<li>\n<p>Declined</p>\n</li>\n<li>\n<p><a href=\"https://forum.zcashcom"
+        },
+        {
+          "decision": "declined",
+          "yes_votes": null,
+          "no_votes": null,
+          "context": "ion-campaign/58427\">Rypto: Zcash Privacy Content &amp; Amplification Campaign</a></p>\n</li>\n<li>\n<p>Declined</p>\n</li>\n<li>\n<p><a href=\"https://forum.zcashcom"
+        },
+        {
+          "decision": "declined",
+          "yes_votes": null,
+          "no_votes": null,
+          "context": "-compatibility-for-wallet-core/58446\">Zcash NU7 Compatibility for Wallet Core</a></p>\n</li>\n<li>\n<p>Declined</p>\n</li>\n<li>\n<p><a href=\"https://forum.zcashcom"
+        },
+        {
+          "decision": "declined",
+          "yes_votes": null,
+          "no_votes": null,
+          "context": "wiki-localization-weekly-bilingual-digest/58451\">Zcash Localization Hub RU/UA</a></p>\n</li>\n<li>\n<p>Declined</p>\n</li>\n<li>\n<p><a href=\"https://forum.zcashcom"
+        },
+        {
+          "decision": "declined",
+          "yes_votes": null,
+          "no_votes": null,
+          "context": "g-grant-proposal/58454\">ZecLink \u2014 Making Zcash Payments Simple and Accessible</a></p>\n</li>\n<li>\n<p>Declined</p>\n</li>\n<li>\n<p><a href=\"https://forum.zcashcom"
+        },
+        {
+          "decision": "declined",
+          "yes_votes": null,
+          "no_votes": null,
+          "context": "tless-grpc-network-for-zcash/58506\">Zbeam: A Trustless gRPC Network for Zcash</a></p>\n</li>\n<li>\n<p>Declined</p>\n</li>\n<li>\n<p><a href=\"https://forum.zcashcom"
+        },
+        {
+          "decision": "declined",
+          "yes_votes": null,
+          "no_votes": null,
+          "context": "-application-zcash-durable-payment-outbox/58421\">Zcash Durable Payment Outbox</a></p>\n</li>\n<li>\n<p>Declined</p>\n</li>\n<li>\n<p><a href=\"https://forum.zcashcom"
+        },
+        {
+          "decision": "declined",
+          "yes_votes": null,
+          "no_votes": null,
+          "context": "application-unpair-a-route-aggregator-through-the-shielded-pool/58537\">Unpair</a></p>\n</li>\n<li>\n<p>Declined</p>\n</li>\n<li>\n<p><a href=\"https://forum.zcashcom"
+        },
+        {
+          "decision": "declined",
+          "yes_votes": null,
+          "no_votes": null,
+          "context": "r-the-zcash-stack/58554\">Post-quantum readiness inventory for the Zcash stack</a></p>\n</li>\n<li>\n<p>Declined</p>\n</li>\n<li>\n<p><a href=\"https://forum.zcashcom"
+        },
+        {
+          "decision": "declined",
+          "yes_votes": null,
+          "no_votes": null,
+          "context": "uthenticated-shielded-sync-gateway/58559\">Authenticated Shielded Sync Gateway</a></p>\n</li>\n<li>\n<p>Declined</p>\n</li>\n<li>\n<p><a href=\"https://forum.zcashcom"
+        },
+        {
+          "decision": "declined",
+          "yes_votes": null,
+          "no_votes": null,
+          "context": "rogramme/58583\">Zynova: Online Zcash Privacy Education and Adoption Programme</a></p>\n</li>\n<li>\n<p>Declined</p>\n</li>\n<li>\n<p><a href=\"https://forum.zcashcom"
+        },
+        {
+          "decision": "declined",
+          "yes_votes": null,
+          "no_votes": null,
+          "context": "=\"https://forum.zcashcommunity.com/t/zarcade-grant-application/58589\">Zarcade</a></p>\n</li>\n<li>\n<p>Declined</p>\n</li>\n<li>\n<p><a href=\"https://forum.zcashcom"
+        },
+        {
+          "decision": "declined",
+          "yes_votes": null,
+          "no_votes": null,
+          "context": "-pasta-assembly-verification-bridge/58614\">Pasta Assembly Verification Bridge</a></p>\n</li>\n<li>\n<p>Declined</p>\n</li>\n<li>\n<p><a href=\"https://forum.zcashcom"
+        },
+        {
+          "decision": "declined",
+          "yes_votes": null,
+          "no_votes": null,
+          "context": "unity.com/t/zecmap-the-global-map-of-businesses-accepting-zcash/58641\">Zecmap</a></p>\n</li>\n<li>\n<p>Declined</p>\n</li>\n<li>\n<p><a href=\"https://forum.zcashcom"
+        },
+        {
+          "decision": "declined",
+          "yes_votes": null,
+          "no_votes": null,
+          "context": "munity.com/t/grant-application-shielded-quest-2026/58646\">Shielded Quest 2026</a></p>\n</li>\n<li>\n<p>Declined</p>\n</li>\n<li>\n<p><a href=\"https://forum.zcashcom"
+        },
+        {
+          "decision": "declined",
+          "yes_votes": null,
+          "no_votes": null,
+          "context": "estnet Infrastructure 2026\u201327</a></p>\n</li>\n<li>\n<p>Partial approval ($5,000 retroactive; remainder declined)</p>\n</li>\n<li>\n<p><a href=\"https://forum.zcashco"
+        },
+        {
+          "decision": "declined",
+          "yes_votes": null,
+          "no_votes": null,
+          "context": "-escrow-for-p2p-commerce/58714\">Shielded 2-of-3 FROST Escrow for P2P Commerce</a></p>\n</li>\n<li>\n<p>Declined</p>\n</li>\n<li>\n<p><a href=\"https://forum.zcashcom"
+        },
+        {
+          "decision": "declined",
+          "yes_votes": null,
+          "no_votes": null,
+          "context": "munity.com/t/grant-application-counzil-dao-manager/58617\">Counzil DAO Manager</a></p>\n</li>\n<li>\n<p>Declined</p>\n</li>\n<li>\n<p><a href=\"https://forum.zcashcom"
+        },
+        {
+          "decision": "declined",
+          "yes_votes": null,
+          "no_votes": null,
+          "context": "idency-december-2026/58733\">Zcash Privacy Developers Residency, December 2026</a></p>\n</li>\n<li>\n<p>Declined</p>\n</li>\n<li>\n<p><a href=\"https://forum.zcashcom"
+        },
+        {
+          "decision": "declined",
+          "yes_votes": null,
+          "no_votes": null,
+          "context": "walletconnect-for-zcash/58756\">Kestrel: Native Mobile WalletConnect for Zcash</a></p>\n</li>\n<li>\n<p>Declined</p>\n</li>\n<li>\n<p><a href=\"https://forum.zcashcom"
+        },
+        {
+          "decision": "declined",
+          "yes_votes": null,
+          "no_votes": null,
+          "context": "dresses-out-of-ai-chats-and-public-bug-reports/58784\">Forg3t Shield for Zcash</a></p>\n</li>\n<li>\n<p>Declined</p>\n</li>\n<li>\n<p><a href=\"https://forum.zcashcom"
+        },
+        {
+          "decision": "declined",
+          "yes_votes": null,
+          "no_votes": null,
+          "context": "-application-zip-321-conformance-notebook/58297\">ZIP-321 Conformance Notebook</a></p>\n</li>\n<li>\n<p>Declined</p>\n</li>\n<li>\n<p><a href=\"https://forum.zcashcom"
+        },
+        {
+          "decision": "declined",
+          "yes_votes": null,
+          "no_votes": null,
+          "context": "it-zec-bridging/58829\">Zethora - Orchard Integration Audit &amp; ZEC Bridging</a></p>\n</li>\n<li>\n<p>Declined</p>\n</li>\n<li>\n<p><a href=\"https://forum.zcashcom"
+        },
+        {
+          "decision": "declined",
+          "yes_votes": null,
+          "no_votes": null,
+          "context": "eveloper-workshop-session/58834\">Zcash East Africa Developer Workshop Session</a></p>\n</li>\n<li>\n<p>Declined</p>\n</li>\n<li>\n<p><a href=\"https://forum.zcashcom"
+        },
+        {
+          "decision": "declined",
+          "yes_votes": null,
+          "no_votes": null,
+          "context": "d/58869\">Automated FROST Co-signer: Spending Limits an Agent Can\u2019t Get Around</a></p>\n</li>\n<li>\n<p>Declined</p>\n</li>\n<li>\n<p><a href=\"https://forum.zcashcom"
+        },
+        {
+          "decision": "approved",
+          "yes_votes": null,
+          "no_votes": null,
+          "context": "they\u2019ve worked on getting some wallets to use their standard. I hope it ends up being a ZIP that is approved, but even if it\u2019s not, it\u2019s a valuable exercise i"
+        },
+        {
+          "decision": "approved",
+          "yes_votes": null,
+          "no_votes": null,
+          "context": "us that we need it to be very usable, and I hope this ZIP helps make that happen.</p>\n</li>\n<li>\n<p>Approved</p>\n</li>\n<li>\n<p><a href=\"https://forum.zcashcom"
+        },
+        {
+          "decision": "declined",
+          "yes_votes": null,
+          "no_votes": null,
+          "context": "z: I agree with others. Reject from me.</p>\n</li>\n<li>\n<p>Paul: I reject as well.</p>\n</li>\n<li>\n<p>Declined</p>\n</li>\n<li>\n<p><a href=\"https://forum.zcashcom"
+        },
+        {
+          "decision": "approved",
+          "yes_votes": null,
+          "no_votes": null,
+          "context": "I\u2019d just like to make one important point: being a skilled AI operator isn\u2019t enough to get a grant approved by ZCG. You need to actually understand the field"
+        },
+        {
+          "decision": "declined",
+          "yes_votes": null,
+          "no_votes": null,
+          "context": "re. It\u2019s a reject from me.</p>\n</li>\n<li>\n<p>Paul: I reject for the same reasons.</p>\n</li>\n<li>\n<p>Declined</p>\n</li>\n<li>\n<p><a href=\"https://forum.zcashcom"
+        },
+        {
+          "decision": "declined",
+          "yes_votes": null,
+          "no_votes": null,
+          "context": "nd for this, I might consider it, but right now I haven\u2019t seen it. It\u2019s a reject.</p>\n</li>\n<li>\n<p>Declined</p>\n</li>\n<li>\n<p><a href=\"https://forum.zcashcom"
+        },
+        {
+          "decision": "declined",
+          "yes_votes": null,
+          "no_votes": null,
+          "context": "projects. It\u2019s a reject from me.</p>\n</li>\n<li>\n<p>Paul: Same here, same reasons.</p>\n</li>\n<li>\n<p>Declined</p>\n</li>\n<li>\n<p><a href=\"https://forum.zcashcom"
+        },
+        {
+          "decision": "declined",
+          "yes_votes": null,
+          "no_votes": null,
+          "context": "i>\n<p>Zerodartz: I agree with others.</p>\n</li>\n<li>\n<p>Paul: Same here. Decline.</p>\n</li>\n<li>\n<p>Declined</p>\n</li>\n<li>\n<p><a href=\"https://forum.zcashcom"
+        },
+        {
+          "decision": "declined",
+          "yes_votes": null,
+          "no_votes": null,
+          "context": "I didn\u2019t find the quality exceptional enough to be worth funding. Reject from me.</p>\n</li>\n<li>\n<p>Declined</p>\n</li>\n<li>\n<p><a href=\"https://forum.zcashcom"
+        },
+        {
+          "decision": "declined",
+          "yes_votes": null,
+          "no_votes": null,
+          "context": "me.</p>\n</li>\n<li>\n<p>Paul: Decline.</p>\n</li>\n<li>\n<p>Zerodartz: Same, decline.</p>\n</li>\n<li>\n<p>Declined</p>\n</li>\n<li>\n<p><a href=\"https://forum.zcashcom"
+        },
+        {
+          "decision": "declined",
+          "yes_votes": null,
+          "no_votes": null,
+          "context": "ere needs to be some quality checks. I think most of this could be ZecHub\u2019s work.</p>\n</li>\n<li>\n<p>Declined</p>\n</li>\n<li>\n<p><a href=\"https://forum.zcashcom"
+        },
+        {
+          "decision": "declined",
+          "yes_votes": null,
+          "no_votes": null,
+          "context": "ng proposals without public source code or a verifiable development track record.</p>\n</li>\n<li>\n<p>Declined</p>\n</li>\n<li>\n<p><a href=\"https://forum.zcashcom"
+        },
+        {
+          "decision": "declined",
+          "yes_votes": null,
+          "no_votes": null,
+          "context": "o details on how it\u2019s going to be done.</p>\n</li>\n<li>\n<p>Paul: I reject as well.</p>\n</li>\n<li>\n<p>Declined</p>\n</li>\n<li>\n<p><a href=\"https://forum.zcashcom"
+        },
+        {
+          "decision": "declined",
+          "yes_votes": null,
+          "no_votes": null,
+          "context": "<p>Zerodartz: It\u2019s a reject from me.</p>\n</li>\n<li>\n<p>Paul: I\u2019ll reject as well.</p>\n</li>\n<li>\n<p>Declined</p>\n</li>\n<li>\n<p><a href=\"https://forum.zcashcom"
+        },
+        {
+          "decision": "declined",
+          "yes_votes": null,
+          "no_votes": null,
+          "context": "ce, and not even a very good one. I\u2019m not interested in this being part of Zcash.</p>\n</li>\n<li>\n<p>Declined</p>\n</li>\n<li>\n<p><a href=\"https://forum.zcashcom"
+        },
+        {
+          "decision": "declined",
+          "yes_votes": null,
+          "no_votes": null,
+          "context": "it too early for this kind of grant.</p>\n</li>\n<li>\n<p>Paul: Reject here as well.</p>\n</li>\n<li>\n<p>Declined</p>\n</li>\n<li>\n<p><a href=\"https://forum.zcashcom"
+        },
+        {
+          "decision": "declined",
+          "yes_votes": null,
+          "no_votes": null,
+          "context": "rom some of the key engineers in the ecosystem that these adjustments are needed.</p>\n</li>\n<li>\n<p>Declined</p>\n</li>\n</ul>"
+        }
+      ],
+      "content_length": 34795
+    },
     {
       "topic_id": 59650,
       "title": "Zcash Community Grants (ZCG) Meeting Minutes 11/23/2026",
       "meeting_date": "11/23/2026",
       "created_at": "2026-11-25T15:04:45.934Z",
       "url": "https://forum.zcashcommunity.com/t/zcash-community-grants-zcg-meeting-minutes-11-23-2026/59650",
-      "views": 207,
+      "views": 257,
       "reply_count": 3,
-      "like_count": 9,
+      "like_count": 11,
       "grants_discussed": [
         {
           "decision": "declined",
@@ -310,307 +605,12 @@
       "content_length": 40585
     },
     {
-      "topic_id": 59204,
-      "title": "Zcash Community Grants Meeting Minutes 11/9/2026",
-      "meeting_date": "11/9/2026",
-      "created_at": "2026-11-11T14:03:07.542Z",
-      "url": "https://forum.zcashcommunity.com/t/zcash-community-grants-meeting-minutes-11-9-2026/59204",
-      "views": 269,
-      "reply_count": 0,
-      "like_count": 5,
-      "grants_discussed": [
-        {
-          "decision": "approved",
-          "yes_votes": null,
-          "no_votes": null,
-          "context": "FROST co-signing for shielded ZEC: open specs and a reference implementation</a></p>\n</li>\n<li>\n<p>Approved</p>\n</li>\n<li>\n<p><a href=\"https://forum.zcashcom"
-        },
-        {
-          "decision": "declined",
-          "yes_votes": null,
-          "no_votes": null,
-          "context": "ash-zip-311/58332\">zreceipt: payment disclosures for shielded Zcash (ZIP 311)</a></p>\n</li>\n<li>\n<p>Declined</p>\n</li>\n<li>\n<p><a href=\"https://forum.zcashcom"
-        },
-        {
-          "decision": "declined",
-          "yes_votes": null,
-          "no_votes": null,
-          "context": "\">Pasta GLV Scalar Split Assurance: Source-Linked Proofs for Pallas and Vesta</a></p>\n</li>\n<li>\n<p>Declined</p>\n</li>\n<li>\n<p><a href=\"https://forum.zcashcom"
-        },
-        {
-          "decision": "declined",
-          "yes_votes": null,
-          "no_votes": null,
-          "context": "h/58393/2\">Develop a Go interface to state-of-the-art Zcash light-wallet tech</a></p>\n</li>\n<li>\n<p>Declined</p>\n</li>\n<li>\n<p><a href=\"https://forum.zcashcom"
-        },
-        {
-          "decision": "declined",
-          "yes_votes": null,
-          "no_votes": null,
-          "context": "ish/58405\">Zash: free, open-source Zcash education bot and channel in Spanish</a></p>\n</li>\n<li>\n<p>Declined</p>\n</li>\n<li>\n<p><a href=\"https://forum.zcashcom"
-        },
-        {
-          "decision": "declined",
-          "yes_votes": null,
-          "no_votes": null,
-          "context": "f of the GLV recoding and ladder in pasta_curves (part 3 of pasta_curves#174)</a></p>\n</li>\n<li>\n<p>Declined</p>\n</li>\n<li>\n<p><a href=\"https://forum.zcashcom"
-        },
-        {
-          "decision": "declined",
-          "yes_votes": null,
-          "no_votes": null,
-          "context": "ion-campaign/58427\">Rypto: Zcash Privacy Content &amp; Amplification Campaign</a></p>\n</li>\n<li>\n<p>Declined</p>\n</li>\n<li>\n<p><a href=\"https://forum.zcashcom"
-        },
-        {
-          "decision": "declined",
-          "yes_votes": null,
-          "no_votes": null,
-          "context": "-compatibility-for-wallet-core/58446\">Zcash NU7 Compatibility for Wallet Core</a></p>\n</li>\n<li>\n<p>Declined</p>\n</li>\n<li>\n<p><a href=\"https://forum.zcashcom"
-        },
-        {
-          "decision": "declined",
-          "yes_votes": null,
-          "no_votes": null,
-          "context": "wiki-localization-weekly-bilingual-digest/58451\">Zcash Localization Hub RU/UA</a></p>\n</li>\n<li>\n<p>Declined</p>\n</li>\n<li>\n<p><a href=\"https://forum.zcashcom"
-        },
-        {
-          "decision": "declined",
-          "yes_votes": null,
-          "no_votes": null,
-          "context": "g-grant-proposal/58454\">ZecLink \u2014 Making Zcash Payments Simple and Accessible</a></p>\n</li>\n<li>\n<p>Declined</p>\n</li>\n<li>\n<p><a href=\"https://forum.zcashcom"
-        },
-        {
-          "decision": "declined",
-          "yes_votes": null,
-          "no_votes": null,
-          "context": "tless-grpc-network-for-zcash/58506\">Zbeam: A Trustless gRPC Network for Zcash</a></p>\n</li>\n<li>\n<p>Declined</p>\n</li>\n<li>\n<p><a href=\"https://forum.zcashcom"
-        },
-        {
-          "decision": "declined",
-          "yes_votes": null,
-          "no_votes": null,
-          "context": "-application-zcash-durable-payment-outbox/58421\">Zcash Durable Payment Outbox</a></p>\n</li>\n<li>\n<p>Declined</p>\n</li>\n<li>\n<p><a href=\"https://forum.zcashcom"
-        },
-        {
-          "decision": "declined",
-          "yes_votes": null,
-          "no_votes": null,
-          "context": "application-unpair-a-route-aggregator-through-the-shielded-pool/58537\">Unpair</a></p>\n</li>\n<li>\n<p>Declined</p>\n</li>\n<li>\n<p><a href=\"https://forum.zcashcom"
-        },
-        {
-          "decision": "declined",
-          "yes_votes": null,
-          "no_votes": null,
-          "context": "r-the-zcash-stack/58554\">Post-quantum readiness inventory for the Zcash stack</a></p>\n</li>\n<li>\n<p>Declined</p>\n</li>\n<li>\n<p><a href=\"https://forum.zcashcom"
-        },
-        {
-          "decision": "declined",
-          "yes_votes": null,
-          "no_votes": null,
-          "context": "uthenticated-shielded-sync-gateway/58559\">Authenticated Shielded Sync Gateway</a></p>\n</li>\n<li>\n<p>Declined</p>\n</li>\n<li>\n<p><a href=\"https://forum.zcashcom"
-        },
-        {
-          "decision": "declined",
-          "yes_votes": null,
-          "no_votes": null,
-          "context": "rogramme/58583\">Zynova: Online Zcash Privacy Education and Adoption Programme</a></p>\n</li>\n<li>\n<p>Declined</p>\n</li>\n<li>\n<p><a href=\"https://forum.zcashcom"
-        },
-        {
-          "decision": "declined",
-          "yes_votes": null,
-          "no_votes": null,
-          "context": "=\"https://forum.zcashcommunity.com/t/zarcade-grant-application/58589\">Zarcade</a></p>\n</li>\n<li>\n<p>Declined</p>\n</li>\n<li>\n<p><a href=\"https://forum.zcashcom"
-        },
-        {
-          "decision": "declined",
-          "yes_votes": null,
-          "no_votes": null,
-          "context": "-pasta-assembly-verification-bridge/58614\">Pasta Assembly Verification Bridge</a></p>\n</li>\n<li>\n<p>Declined</p>\n</li>\n<li>\n<p><a href=\"https://forum.zcashcom"
-        },
-        {
-          "decision": "declined",
-          "yes_votes": null,
-          "no_votes": null,
-          "context": "unity.com/t/zecmap-the-global-map-of-businesses-accepting-zcash/58641\">Zecmap</a></p>\n</li>\n<li>\n<p>Declined</p>\n</li>\n<li>\n<p><a href=\"https://forum.zcashcom"
-        },
-        {
-          "decision": "declined",
-          "yes_votes": null,
-          "no_votes": null,
-          "context": "munity.com/t/grant-application-shielded-quest-2026/58646\">Shielded Quest 2026</a></p>\n</li>\n<li>\n<p>Declined</p>\n</li>\n<li>\n<p><a href=\"https://forum.zcashcom"
-        },
-        {
-          "decision": "declined",
-          "yes_votes": null,
-          "no_votes": null,
-          "context": "estnet Infrastructure 2026\u201327</a></p>\n</li>\n<li>\n<p>Partial approval ($5,000 retroactive; remainder declined)</p>\n</li>\n<li>\n<p><a href=\"https://forum.zcashco"
-        },
-        {
-          "decision": "declined",
-          "yes_votes": null,
-          "no_votes": null,
-          "context": "-escrow-for-p2p-commerce/58714\">Shielded 2-of-3 FROST Escrow for P2P Commerce</a></p>\n</li>\n<li>\n<p>Declined</p>\n</li>\n<li>\n<p><a href=\"https://forum.zcashcom"
-        },
-        {
-          "decision": "declined",
-          "yes_votes": null,
-          "no_votes": null,
-          "context": "munity.com/t/grant-application-counzil-dao-manager/58617\">Counzil DAO Manager</a></p>\n</li>\n<li>\n<p>Declined</p>\n</li>\n<li>\n<p><a href=\"https://forum.zcashcom"
-        },
-        {
-          "decision": "declined",
-          "yes_votes": null,
-          "no_votes": null,
-          "context": "idency-december-2026/58733\">Zcash Privacy Developers Residency, December 2026</a></p>\n</li>\n<li>\n<p>Declined</p>\n</li>\n<li>\n<p><a href=\"https://forum.zcashcom"
-        },
-        {
-          "decision": "declined",
-          "yes_votes": null,
-          "no_votes": null,
-          "context": "walletconnect-for-zcash/58756\">Kestrel: Native Mobile WalletConnect for Zcash</a></p>\n</li>\n<li>\n<p>Declined</p>\n</li>\n<li>\n<p><a href=\"https://forum.zcashcom"
-        },
-        {
-          "decision": "declined",
-          "yes_votes": null,
-          "no_votes": null,
-          "context": "dresses-out-of-ai-chats-and-public-bug-reports/58784\">Forg3t Shield for Zcash</a></p>\n</li>\n<li>\n<p>Declined</p>\n</li>\n<li>\n<p><a href=\"https://forum.zcashcom"
-        },
-        {
-          "decision": "declined",
-          "yes_votes": null,
-          "no_votes": null,
-          "context": "-application-zip-321-conformance-notebook/58297\">ZIP-321 Conformance Notebook</a></p>\n</li>\n<li>\n<p>Declined</p>\n</li>\n<li>\n<p><a href=\"https://forum.zcashcom"
-        },
-        {
-          "decision": "declined",
-          "yes_votes": null,
-          "no_votes": null,
-          "context": "it-zec-bridging/58829\">Zethora - Orchard Integration Audit &amp; ZEC Bridging</a></p>\n</li>\n<li>\n<p>Declined</p>\n</li>\n<li>\n<p><a href=\"https://forum.zcashcom"
-        },
-        {
-          "decision": "declined",
-          "yes_votes": null,
-          "no_votes": null,
-          "context": "eveloper-workshop-session/58834\">Zcash East Africa Developer Workshop Session</a></p>\n</li>\n<li>\n<p>Declined</p>\n</li>\n<li>\n<p><a href=\"https://forum.zcashcom"
-        },
-        {
-          "decision": "declined",
-          "yes_votes": null,
-          "no_votes": null,
-          "context": "d/58869\">Automated FROST Co-signer: Spending Limits an Agent Can\u2019t Get Around</a></p>\n</li>\n<li>\n<p>Declined</p>\n</li>\n<li>\n<p><a href=\"https://forum.zcashcom"
-        },
-        {
-          "decision": "approved",
-          "yes_votes": null,
-          "no_votes": null,
-          "context": "they\u2019ve worked on getting some wallets to use their standard. I hope it ends up being a ZIP that is approved, but even if it\u2019s not, it\u2019s a valuable exercise i"
-        },
-        {
-          "decision": "approved",
-          "yes_votes": null,
-          "no_votes": null,
-          "context": "us that we need it to be very usable, and I hope this ZIP helps make that happen.</p>\n</li>\n<li>\n<p>Approved</p>\n</li>\n<li>\n<p><a href=\"https://forum.zcashcom"
-        },
-        {
-          "decision": "declined",
-          "yes_votes": null,
-          "no_votes": null,
-          "context": "z: I agree with others. Reject from me.</p>\n</li>\n<li>\n<p>Paul: I reject as well.</p>\n</li>\n<li>\n<p>Declined</p>\n</li>\n<li>\n<p><a href=\"https://forum.zcashcom"
-        },
-        {
-          "decision": "approved",
-          "yes_votes": null,
-          "no_votes": null,
-          "context": "I\u2019d just like to make one important point: being a skilled AI operator isn\u2019t enough to get a grant approved by ZCG. You need to actually understand the field"
-        },
-        {
-          "decision": "declined",
-          "yes_votes": null,
-          "no_votes": null,
-          "context": "re. It\u2019s a reject from me.</p>\n</li>\n<li>\n<p>Paul: I reject for the same reasons.</p>\n</li>\n<li>\n<p>Declined</p>\n</li>\n<li>\n<p><a href=\"https://forum.zcashcom"
-        },
-        {
-          "decision": "declined",
-          "yes_votes": null,
-          "no_votes": null,
-          "context": "nd for this, I might consider it, but right now I haven\u2019t seen it. It\u2019s a reject.</p>\n</li>\n<li>\n<p>Declined</p>\n</li>\n<li>\n<p><a href=\"https://forum.zcashcom"
-        },
-        {
-          "decision": "declined",
-          "yes_votes": null,
-          "no_votes": null,
-          "context": "projects. It\u2019s a reject from me.</p>\n</li>\n<li>\n<p>Paul: Same here, same reasons.</p>\n</li>\n<li>\n<p>Declined</p>\n</li>\n<li>\n<p><a href=\"https://forum.zcashcom"
-        },
-        {
-          "decision": "declined",
-          "yes_votes": null,
-          "no_votes": null,
-          "context": "i>\n<p>Zerodartz: I agree with others.</p>\n</li>\n<li>\n<p>Paul: Same here. Decline.</p>\n</li>\n<li>\n<p>Declined</p>\n</li>\n<li>\n<p><a href=\"https://forum.zcashcom"
-        },
-        {
-          "decision": "declined",
-          "yes_votes": null,
-          "no_votes": null,
-          "context": "I didn\u2019t find the quality exceptional enough to be worth funding. Reject from me.</p>\n</li>\n<li>\n<p>Declined</p>\n</li>\n<li>\n<p><a href=\"https://forum.zcashcom"
-        },
-        {
-          "decision": "declined",
-          "yes_votes": null,
-          "no_votes": null,
-          "context": "me.</p>\n</li>\n<li>\n<p>Paul: Decline.</p>\n</li>\n<li>\n<p>Zerodartz: Same, decline.</p>\n</li>\n<li>\n<p>Declined</p>\n</li>\n<li>\n<p><a href=\"https://forum.zcashcom"
-        },
-        {
-          "decision": "declined",
-          "yes_votes": null,
-          "no_votes": null,
-          "context": "ere needs to be some quality checks. I think most of this could be ZecHub\u2019s work.</p>\n</li>\n<li>\n<p>Declined</p>\n</li>\n<li>\n<p><a href=\"https://forum.zcashcom"
-        },
-        {
-          "decision": "declined",
-          "yes_votes": null,
-          "no_votes": null,
-          "context": "ng proposals without public source code or a verifiable development track record.</p>\n</li>\n<li>\n<p>Declined</p>\n</li>\n<li>\n<p><a href=\"https://forum.zcashcom"
-        },
-        {
-          "decision": "declined",
-          "yes_votes": null,
-          "no_votes": null,
-          "context": "o details on how it\u2019s going to be done.</p>\n</li>\n<li>\n<p>Paul: I reject as well.</p>\n</li>\n<li>\n<p>Declined</p>\n</li>\n<li>\n<p><a href=\"https://forum.zcashcom"
-        },
-        {
-          "decision": "declined",
-          "yes_votes": null,
-          "no_votes": null,
-          "context": "<p>Zerodartz: It\u2019s a reject from me.</p>\n</li>\n<li>\n<p>Paul: I\u2019ll reject as well.</p>\n</li>\n<li>\n<p>Declined</p>\n</li>\n<li>\n<p><a href=\"https://forum.zcashcom"
-        },
-        {
-          "decision": "declined",
-          "yes_votes": null,
-          "no_votes": null,
-          "context": "ce, and not even a very good one. I\u2019m not interested in this being part of Zcash.</p>\n</li>\n<li>\n<p>Declined</p>\n</li>\n<li>\n<p><a href=\"https://forum.zcashcom"
-        },
-        {
-          "decision": "declined",
-          "yes_votes": null,
-          "no_votes": null,
-          "context": "it too early for this kind of grant.</p>\n</li>\n<li>\n<p>Paul: Reject here as well.</p>\n</li>\n<li>\n<p>Declined</p>\n</li>\n<li>\n<p><a href=\"https://forum.zcashcom"
-        },
-        {
-          "decision": "declined",
-          "yes_votes": null,
-          "no_votes": null,
-          "context": "rom some of the key engineers in the ecosystem that these adjustments are needed.</p>\n</li>\n<li>\n<p>Declined</p>\n</li>\n</ul>"
-        }
-      ],
-      "content_length": 34795
-    },
-    {
       "topic_id": 58488,
       "title": "Zcash Community Grants Meeting Minutes 10/23/2026",
       "meeting_date": "10/23/2026",
       "created_at": "2026-10-25T12:21:45.657Z",
       "url": "https://forum.zcashcommunity.com/t/zcash-community-grants-meeting-minutes-10-23-2026/58488",
-      "views": 259,
+      "views": 274,
       "reply_count": 1,
       "like_count": 6,
       "grants_discussed": [
@@ -791,7 +791,7 @@
       "meeting_date": "10/12/2026",
       "created_at": "2026-10-14T12:54:42.189Z",
       "url": "https://forum.zcashcommunity.com/t/zcash-community-grants-meeting-minutes-10-12-2026/58182",
-      "views": 463,
+      "views": 486,
       "reply_count": 0,
       "like_count": 5,
       "grants_discussed": [
@@ -1026,7 +1026,7 @@
       "meeting_date": "9/28/2026",
       "created_at": "2026-09-30T13:11:16.066Z",
       "url": "https://forum.zcashcommunity.com/t/zcash-community-grants-zcg-meeting-minutes-9-28-2026/57928",
-      "views": 276,
+      "views": 284,
       "reply_count": 0,
       "like_count": 7,
       "grants_discussed": [
@@ -1237,7 +1237,7 @@
       "meeting_date": "9/14/2026",
       "created_at": "2026-09-15T15:03:39.316Z",
       "url": "https://forum.zcashcommunity.com/t/zcash-community-grants-meeting-minutes-9-14-2026/57615",
-      "views": 460,
+      "views": 468,
       "reply_count": 10,
       "like_count": 8,
       "grants_discussed": [
@@ -1418,7 +1418,7 @@
       "meeting_date": "8/31/2026",
       "created_at": "2026-09-02T19:21:23.615Z",
       "url": "https://forum.zcashcommunity.com/t/zcash-community-grants-meeting-minutes-8-31-2026/57394",
-      "views": 410,
+      "views": 418,
       "reply_count": 1,
       "like_count": 12,
       "grants_discussed": [
@@ -1545,7 +1545,7 @@
       "meeting_date": "8/3/2026",
       "created_at": "2026-08-05T12:50:37.060Z",
       "url": "https://forum.zcashcommunity.com/t/zcash-community-grants-meeting-minutes-8-3-2026/56909",
-      "views": 265,
+      "views": 270,
       "reply_count": 0,
       "like_count": 7,
       "grants_discussed": [
@@ -1648,7 +1648,7 @@
       "meeting_date": "7/20/2026",
       "created_at": "2026-07-21T21:00:27.390Z",
       "url": "https://forum.zcashcommunity.com/t/zcash-community-grants-zcg-meeting-minutes-7-20-2026/56763",
-      "views": 328,
+      "views": 343,
       "reply_count": 0,
       "like_count": 8,
       "grants_discussed": [
@@ -1841,7 +1841,7 @@
       "meeting_date": "7/6/2026",
       "created_at": "2026-07-07T13:43:10.570Z",
       "url": "https://forum.zcashcommunity.com/t/zcash-community-grants-zcg-meeting-minutes-7-6-2026/56577",
-      "views": 480,
+      "views": 488,
       "reply_count": 1,
       "like_count": 7,
       "grants_discussed": [

@@ -1,13 +1,105 @@
 {
-  "scraped_at": "2026-11-30T22:19:54.025080+00:00",
-  "total_issues": 96,
+  "scraped_at": "2026-12-07T22:43:15.025709+00:00",
+  "total_issues": 95,
   "grants": [
     {
-      "issue_number": 614,
-      "title": "Grant Application - Shielded Zcash in Coin Wallet",
-      "author": "Dolorozo",
-      "created_at": "2026-11-30T19:33:59Z",
-      "updated_at": "2026-11-30T19:38:18Z",
+      "issue_number": 629,
+      "title": "Grant Application - ZecHub 2027",
+      "author": "zksquirrel",
+      "created_at": "2026-12-07T20:23:43Z",
+      "updated_at": "2026-12-07T22:05:36Z",
+      "closed_at": null,
+      "state": "open",
+      "status": "under_review",
+      "labels": [
+        "\ud83d\udccb Grant Application",
+        "\ud83d\udc40 Ready For ZCG Review"
+      ],
+      "milestones_completed": 0,
+      "requested_amount": null,
+      "category": "Education",
+      "url": "https://github.com/ZcashCommunityGrants/zcashcommunitygrants/issues/629",
+      "comments_count": 2
+    },
+    {
+      "issue_number": 628,
+      "title": "Changerella \u2014 Expanding Shielded Zcash Adoption Through Cross-Chain Swaps",
+      "author": "Changerella",
+      "created_at": "2026-12-07T19:10:56Z",
+      "updated_at": "2026-12-07T19:11:06Z",
+      "closed_at": null,
+      "state": "open",
+      "status": "unknown",
+      "labels": [],
+      "milestones_completed": 0,
+      "requested_amount": null,
+      "category": "Integration",
+      "url": "https://github.com/ZcashCommunityGrants/zcashcommunitygrants/issues/628",
+      "comments_count": 1
+    },
+    {
+      "issue_number": 627,
+      "title": "Grant Application - Mitsu 3D PUF: Zero-Power Tamper-Responsive Hardware Cold Storage Core (<$2 BOM)",
+      "author": "mitsuproject1",
+      "created_at": "2026-12-07T15:55:37Z",
+      "updated_at": "2026-12-07T17:06:15Z",
+      "closed_at": null,
+      "state": "open",
+      "status": "under_review",
+      "labels": [
+        "\ud83d\udccb Grant Application",
+        "\ud83d\udc40 Ready For ZCG Review"
+      ],
+      "milestones_completed": 0,
+      "requested_amount": null,
+      "category": "Security",
+      "url": "https://github.com/ZcashCommunityGrants/zcashcommunitygrants/issues/627",
+      "comments_count": 4
+    },
+    {
+      "issue_number": 626,
+      "title": "Grant Application - Mosaec: borrow against ZEC without liquidation",
+      "author": "youvandra",
+      "created_at": "2026-12-07T13:41:28Z",
+      "updated_at": "2026-12-07T21:01:23Z",
+      "closed_at": null,
+      "state": "open",
+      "status": "under_review",
+      "labels": [
+        "\ud83d\udccb Grant Application",
+        "\ud83d\udc40 Ready For ZCG Review"
+      ],
+      "milestones_completed": 0,
+      "requested_amount": null,
+      "category": "Non",
+      "url": "https://github.com/ZcashCommunityGrants/zcashcommunitygrants/issues/626",
+      "comments_count": 7
+    },
+    {
+      "issue_number": 625,
+      "title": "Grant Application - zecwear: watch-only Zcash companion for Wear OS",
+      "author": "acxxcxx",
+      "created_at": "2026-12-06T23:37:11Z",
+      "updated_at": "2026-12-07T12:47:25Z",
+      "closed_at": null,
+      "state": "open",
+      "status": "under_review",
+      "labels": [
+        "\ud83d\udccb Grant Application",
+        "\ud83d\udc40 Ready For ZCG Review"
+      ],
+      "milestones_completed": 0,
+      "requested_amount": null,
+      "category": "Wallets",
+      "url": "https://github.com/ZcashCommunityGrants/zcashcommunitygrants/issues/625",
+      "comments_count": 2
+    },
+    {
+      "issue_number": 623,
+      "title": "zip321-kit: ZIP-321 payment URI library and web tool (EN + Bahasa Indonesia)",
+      "author": "GhyExalt",
+      "created_at": "2026-12-05T19:48:19Z",
+      "updated_at": "2026-12-07T12:45:26Z",
       "closed_at": null,
       "state": "open",
       "status": "unknown",
@@ -15,15 +107,159 @@
       "milestones_completed": 0,
       "requested_amount": null,
       "category": "Wallets",
-      "url": "https://github.com/ZcashCommunityGrants/zcashcommunitygrants/issues/614",
+      "url": "https://github.com/ZcashCommunityGrants/zcashcommunitygrants/issues/623",
+      "comments_count": 4
+    },
+    {
+      "issue_number": 622,
+      "title": "Shielded Evidence Attestations for Zcash: verifiable evidence bundles with privacy-preserving on-chain anchoring",
+      "author": "dzatm",
+      "created_at": "2026-12-05T12:15:21Z",
+      "updated_at": "2026-12-07T21:06:35Z",
+      "closed_at": null,
+      "state": "open",
+      "status": "unknown",
+      "labels": [],
+      "milestones_completed": 0,
+      "requested_amount": null,
+      "category": "Non",
+      "url": "https://github.com/ZcashCommunityGrants/zcashcommunitygrants/issues/622",
+      "comments_count": 5
+    },
+    {
+      "issue_number": 621,
+      "title": "Grant Application - Deterministic AST Mutation & Regression Harness for librustzcash and Zebra",
+      "author": "xgbtxy",
+      "created_at": "2026-12-04T00:30:57Z",
+      "updated_at": "2026-12-07T12:43:12Z",
+      "closed_at": "2026-12-07T12:43:12Z",
+      "state": "closed",
+      "status": "process_failure",
+      "labels": [
+        "Closed - Did Not Follow Process"
+      ],
+      "milestones_completed": 0,
+      "requested_amount": null,
+      "category": "Security",
+      "url": "https://github.com/ZcashCommunityGrants/zcashcommunitygrants/issues/621",
+      "comments_count": 1
+    },
+    {
+      "issue_number": 620,
+      "title": "V12 Credits Application - ZChat",
+      "author": "decentrathai",
+      "created_at": "2026-12-03T18:51:17Z",
+      "updated_at": "2026-12-03T18:51:17Z",
+      "closed_at": null,
+      "state": "open",
+      "status": "unknown",
+      "labels": [
+        "\ud83d\udee1\ufe0f V12 Credits Application"
+      ],
+      "milestones_completed": 0,
+      "requested_amount": null,
+      "category": null,
+      "url": "https://github.com/ZcashCommunityGrants/zcashcommunitygrants/issues/620",
+      "comments_count": 0
+    },
+    {
+      "issue_number": 619,
+      "title": "Grant Application - Small-Pool Block Propagation & Notification Toolkit",
+      "author": "bllangozi-ccc",
+      "created_at": "2026-12-02T13:27:31Z",
+      "updated_at": "2026-12-04T12:25:31Z",
+      "closed_at": null,
+      "state": "open",
+      "status": "under_review",
+      "labels": [
+        "\ud83d\udccb Grant Application",
+        "\ud83d\udc40 Ready For ZCG Review"
+      ],
+      "milestones_completed": 0,
+      "requested_amount": null,
+      "category": "Infrastructure",
+      "url": "https://github.com/ZcashCommunityGrants/zcashcommunitygrants/issues/619",
+      "comments_count": 4
+    },
+    {
+      "issue_number": 618,
+      "title": "Zecmap The Global Map Of Businesses Accepting Zcash",
+      "author": "Zecmap",
+      "created_at": "2026-12-02T01:30:35Z",
+      "updated_at": "2026-12-02T14:27:51Z",
+      "closed_at": null,
+      "state": "open",
+      "status": "under_review",
+      "labels": [
+        "\ud83d\udccb Grant Application",
+        "\ud83d\udc40 Ready For ZCG Review"
+      ],
+      "milestones_completed": 0,
+      "requested_amount": null,
+      "category": "Community",
+      "url": "https://github.com/ZcashCommunityGrants/zcashcommunitygrants/issues/618",
       "comments_count": 2
+    },
+    {
+      "issue_number": 617,
+      "title": "Grant Application - {Zcash Wallet Spendability Test Kit}",
+      "author": "devfola",
+      "created_at": "2026-12-01T22:18:55Z",
+      "updated_at": "2026-12-01T23:03:49Z",
+      "closed_at": null,
+      "state": "open",
+      "status": "under_review",
+      "labels": [
+        "\ud83d\udccb Grant Application",
+        "\ud83d\udc40 Ready For ZCG Review"
+      ],
+      "milestones_completed": 0,
+      "requested_amount": null,
+      "category": "Infrastructure",
+      "url": "https://github.com/ZcashCommunityGrants/zcashcommunitygrants/issues/617",
+      "comments_count": 2
+    },
+    {
+      "issue_number": 616,
+      "title": "Grant Application - Speeding up and Formally Verifiying the Nym Mixnet: Harder, Better, Faster, Stronger",
+      "author": "hhalpin",
+      "created_at": "2026-12-01T03:00:43Z",
+      "updated_at": "2026-12-07T21:03:06Z",
+      "closed_at": null,
+      "state": "open",
+      "status": "unknown",
+      "labels": [],
+      "milestones_completed": 0,
+      "requested_amount": null,
+      "category": "Infrastructure",
+      "url": "https://github.com/ZcashCommunityGrants/zcashcommunitygrants/issues/616",
+      "comments_count": 5
+    },
+    {
+      "issue_number": 614,
+      "title": "Grant Application - Shielded Zcash in Coin Wallet",
+      "author": "Dolorozo",
+      "created_at": "2026-11-30T19:33:59Z",
+      "updated_at": "2026-12-03T18:00:40Z",
+      "closed_at": null,
+      "state": "open",
+      "status": "under_review",
+      "labels": [
+        "\ud83d\udccb Grant Application",
+        "\ud83d\udc40 Ready For ZCG Review"
+      ],
+      "milestones_completed": 0,
+      "requested_amount": null,
+      "category": "Wallets",
+      "url": "https://github.com/ZcashCommunityGrants/zcashcommunitygrants/issues/614",
+      "comments_count": 6
     },
     {
       "issue_number": 613,
       "title": "Grant Application - Zcash Matching Fund Payout Check",
       "author": "Crackdevs",
       "created_at": "2026-11-30T17:14:51Z",
-      "updated_at": "2026-11-30T18:50:18Z",
+      "updated_at": "2026-12-01T01:03:54Z",
       "closed_at": null,
       "state": "open",
       "status": "under_review",
@@ -42,7 +278,7 @@
       "title": "Grant Application - Zaino Maintenance and Development (Umbriel Systems)",
       "author": "idky137",
       "created_at": "2026-11-30T13:24:31Z",
-      "updated_at": "2026-11-30T14:13:57Z",
+      "updated_at": "2026-12-04T11:09:07Z",
       "closed_at": null,
       "state": "open",
       "status": "under_review",
@@ -54,7 +290,7 @@
       "requested_amount": null,
       "category": "Infrastructure",
       "url": "https://github.com/ZcashCommunityGrants/zcashcommunitygrants/issues/609",
-      "comments_count": 2
+      "comments_count": 3
     },
     {
       "issue_number": 608,
@@ -193,7 +429,7 @@
       "title": "Grant Application - Speak-EZ Sessions",
       "author": "hard-nett",
       "created_at": "2026-11-26T06:04:18Z",
-      "updated_at": "2026-11-26T14:08:34Z",
+      "updated_at": "2026-12-04T07:40:34Z",
       "closed_at": null,
       "state": "open",
       "status": "under_review",
@@ -231,11 +467,13 @@
       "title": "Grant Application - Intake Triage and Milestone Checks for ZCG (8 week pilot)",
       "author": "dxrpreet123",
       "created_at": "2026-11-25T17:24:50Z",
-      "updated_at": "2026-11-30T14:09:41Z",
-      "closed_at": null,
-      "state": "open",
-      "status": "unknown",
-      "labels": [],
+      "updated_at": "2026-12-02T14:25:36Z",
+      "closed_at": "2026-12-02T14:25:36Z",
+      "state": "closed",
+      "status": "process_failure",
+      "labels": [
+        "Closed - Did Not Follow Process"
+      ],
       "milestones_completed": 0,
       "requested_amount": null,
       "category": "Dedicated Resource",
@@ -247,11 +485,13 @@
       "title": "Grant Application - Gloam: private ZEC on Solana and the round trip to Zcash",
       "author": "cryptoduke01",
       "created_at": "2026-11-25T12:12:17Z",
-      "updated_at": "2026-11-30T14:09:02Z",
-      "closed_at": null,
-      "state": "open",
-      "status": "unknown",
-      "labels": [],
+      "updated_at": "2026-12-02T14:25:22Z",
+      "closed_at": "2026-12-02T14:25:22Z",
+      "state": "closed",
+      "status": "process_failure",
+      "labels": [
+        "Closed - Did Not Follow Process"
+      ],
       "milestones_completed": 0,
       "requested_amount": null,
       "category": "Integration",
@@ -452,7 +692,7 @@
       "title": "Grant Application -Zcash Ecosystem Continuous Fuzzing Campaign in cloud servers (already producing results)",
       "author": "Nathanbyarugaba",
       "created_at": "2026-11-21T10:11:14Z",
-      "updated_at": "2026-11-27T13:54:37Z",
+      "updated_at": "2026-12-02T11:49:51Z",
       "closed_at": null,
       "state": "open",
       "status": "under_review",
@@ -1626,280 +1866,6 @@
       "category": "Security",
       "url": "https://github.com/ZcashCommunityGrants/zcashcommunitygrants/issues/520",
       "comments_count": 6
-    },
-    {
-      "issue_number": 519,
-      "title": "Grant Application - Unpair",
-      "author": "zakrad",
-      "created_at": "2026-10-27T11:31:42Z",
-      "updated_at": "2026-11-11T14:13:55Z",
-      "closed_at": "2026-11-11T14:13:55Z",
-      "state": "closed",
-      "status": "declined",
-      "labels": [
-        "\ud83d\udccb Grant Application",
-        "\ud83d\udc40 Ready For ZCG Review",
-        "\u274c Grant Declined"
-      ],
-      "milestones_completed": 0,
-      "requested_amount": null,
-      "category": "Non",
-      "url": "https://github.com/ZcashCommunityGrants/zcashcommunitygrants/issues/519",
-      "comments_count": 5
-    },
-    {
-      "issue_number": 518,
-      "title": "Grant Application - {Zcash Durable Payment Outbox}",
-      "author": "devfola",
-      "created_at": "2026-10-26T23:05:13Z",
-      "updated_at": "2026-11-11T14:13:20Z",
-      "closed_at": "2026-11-11T14:13:20Z",
-      "state": "closed",
-      "status": "declined",
-      "labels": [
-        "\ud83d\udccb Grant Application",
-        "\ud83d\udc40 Ready For ZCG Review",
-        "\u274c Grant Declined"
-      ],
-      "milestones_completed": 0,
-      "requested_amount": null,
-      "category": "Infrastructure",
-      "url": "https://github.com/ZcashCommunityGrants/zcashcommunitygrants/issues/518",
-      "comments_count": 3
-    },
-    {
-      "issue_number": 517,
-      "title": "Grant Application - Zbeam: A Trustless gRPC Network for Zcash",
-      "author": "chigozzdevv",
-      "created_at": "2026-10-26T11:32:26Z",
-      "updated_at": "2026-11-11T14:12:35Z",
-      "closed_at": "2026-11-11T14:12:35Z",
-      "state": "closed",
-      "status": "declined",
-      "labels": [
-        "\ud83d\udccb Grant Application",
-        "\ud83d\udc40 Ready For ZCG Review",
-        "\u274c Grant Declined"
-      ],
-      "milestones_completed": 0,
-      "requested_amount": null,
-      "category": "Infrastructure",
-      "url": "https://github.com/ZcashCommunityGrants/zcashcommunitygrants/issues/517",
-      "comments_count": 3
-    },
-    {
-      "issue_number": 516,
-      "title": "Grant Application - CryptoMondays With Minds by Animoca Brands",
-      "author": "alivaibhavv",
-      "created_at": "2026-10-25T13:41:23Z",
-      "updated_at": "2026-10-26T11:40:13Z",
-      "closed_at": "2026-10-26T11:32:19Z",
-      "state": "closed",
-      "status": "process_failure",
-      "labels": [
-        "Closed - Did Not Follow Process"
-      ],
-      "milestones_completed": 0,
-      "requested_amount": null,
-      "category": "Community",
-      "url": "https://github.com/ZcashCommunityGrants/zcashcommunitygrants/issues/516",
-      "comments_count": 6
-    },
-    {
-      "issue_number": 515,
-      "title": "Grant Application - Post-quantum readiness inventory for the Zcash stack",
-      "author": "AlekseyKoks-in",
-      "created_at": "2026-10-23T18:33:14Z",
-      "updated_at": "2026-11-11T14:14:39Z",
-      "closed_at": "2026-11-11T14:14:39Z",
-      "state": "closed",
-      "status": "declined",
-      "labels": [
-        "\ud83d\udccb Grant Application",
-        "\ud83d\udc40 Ready For ZCG Review",
-        "\u274c Grant Declined"
-      ],
-      "milestones_completed": 0,
-      "requested_amount": null,
-      "category": "Security",
-      "url": "https://github.com/ZcashCommunityGrants/zcashcommunitygrants/issues/515",
-      "comments_count": 15
-    },
-    {
-      "issue_number": 514,
-      "title": "V12 Credits Application - Zafe",
-      "author": "AnmolBansalDEV",
-      "created_at": "2026-10-23T12:24:27Z",
-      "updated_at": "2026-11-17T20:46:26Z",
-      "closed_at": null,
-      "state": "open",
-      "status": "unknown",
-      "labels": [
-        "\ud83d\udee1\ufe0f V12 Credits Application",
-        "\u2705 V12 Credits Approved",
-        "\ud83d\udce8 V12 Setup Pending"
-      ],
-      "milestones_completed": 0,
-      "requested_amount": null,
-      "category": null,
-      "url": "https://github.com/ZcashCommunityGrants/zcashcommunitygrants/issues/514",
-      "comments_count": 4
-    },
-    {
-      "issue_number": 512,
-      "title": "ZecLink \u2014 Making Zcash Payments Simple and Accessible",
-      "author": "kinkin74",
-      "created_at": "2026-10-22T21:36:42Z",
-      "updated_at": "2026-11-11T14:11:55Z",
-      "closed_at": "2026-11-11T14:11:55Z",
-      "state": "closed",
-      "status": "declined",
-      "labels": [
-        "\ud83d\udccb Grant Application",
-        "\ud83d\udc40 Ready For ZCG Review",
-        "\u274c Grant Declined"
-      ],
-      "milestones_completed": 0,
-      "requested_amount": 40000.0,
-      "category": "Non",
-      "url": "https://github.com/ZcashCommunityGrants/zcashcommunitygrants/issues/512",
-      "comments_count": 4
-    },
-    {
-      "issue_number": 511,
-      "title": "Grant Application - {Zcash NU7 Compatibility for Wallet Core}",
-      "author": "steven3002",
-      "created_at": "2026-10-22T17:08:14Z",
-      "updated_at": "2026-11-11T14:10:29Z",
-      "closed_at": "2026-11-11T14:10:29Z",
-      "state": "closed",
-      "status": "declined",
-      "labels": [
-        "\ud83d\udccb Grant Application",
-        "\ud83d\udc40 Ready For ZCG Review",
-        "\u274c Grant Declined"
-      ],
-      "milestones_completed": 0,
-      "requested_amount": null,
-      "category": "Integration",
-      "url": "https://github.com/ZcashCommunityGrants/zcashcommunitygrants/issues/511",
-      "comments_count": 3
-    },
-    {
-      "issue_number": 510,
-      "title": "Grant Application - Zcash Localization Hub RU/UA",
-      "author": "NoYouDeal",
-      "created_at": "2026-10-22T16:02:24Z",
-      "updated_at": "2026-11-11T14:11:10Z",
-      "closed_at": "2026-11-11T14:11:09Z",
-      "state": "closed",
-      "status": "declined",
-      "labels": [
-        "\ud83d\udccb Grant Application",
-        "\ud83d\udc40 Ready For ZCG Review",
-        "\u274c Grant Declined"
-      ],
-      "milestones_completed": 0,
-      "requested_amount": null,
-      "category": "Education",
-      "url": "https://github.com/ZcashCommunityGrants/zcashcommunitygrants/issues/510",
-      "comments_count": 14
-    },
-    {
-      "issue_number": 509,
-      "title": "Grant Application \u2013 Rypto: Zcash Privacy Content & Amplification Campaign",
-      "author": "ryptocrypto",
-      "created_at": "2026-10-21T11:49:02Z",
-      "updated_at": "2026-11-11T14:09:44Z",
-      "closed_at": "2026-11-11T14:09:44Z",
-      "state": "closed",
-      "status": "declined",
-      "labels": [
-        "\ud83d\udccb Grant Application",
-        "\ud83d\udc40 Ready For ZCG Review",
-        "\u274c Grant Declined"
-      ],
-      "milestones_completed": 0,
-      "requested_amount": null,
-      "category": "Media",
-      "url": "https://github.com/ZcashCommunityGrants/zcashcommunitygrants/issues/509",
-      "comments_count": 6
-    },
-    {
-      "issue_number": 508,
-      "title": "CryptoMondays Community Events",
-      "author": "alivaibhavv",
-      "created_at": "2026-10-21T10:49:26Z",
-      "updated_at": "2026-10-25T12:00:48Z",
-      "closed_at": "2026-10-25T12:00:48Z",
-      "state": "closed",
-      "status": "process_failure",
-      "labels": [
-        "Closed - Did Not Follow Process"
-      ],
-      "milestones_completed": 0,
-      "requested_amount": null,
-      "category": "Community",
-      "url": "https://github.com/ZcashCommunityGrants/zcashcommunitygrants/issues/508",
-      "comments_count": 1
-    },
-    {
-      "issue_number": 507,
-      "title": "Grant Application - Lean proof of the GLV recoding and ladder in pasta_curves (part 3 of pasta_curves#174)",
-      "author": "hm-yousuf",
-      "created_at": "2026-10-21T06:56:13Z",
-      "updated_at": "2026-11-11T14:08:53Z",
-      "closed_at": "2026-11-11T14:08:53Z",
-      "state": "closed",
-      "status": "declined",
-      "labels": [
-        "\ud83d\udccb Grant Application",
-        "\ud83d\udc40 Ready For ZCG Review",
-        "\u274c Grant Declined"
-      ],
-      "milestones_completed": 0,
-      "requested_amount": null,
-      "category": "Infrastructure",
-      "url": "https://github.com/ZcashCommunityGrants/zcashcommunitygrants/issues/507",
-      "comments_count": 7
-    },
-    {
-      "issue_number": 506,
-      "title": "Grant Application - {Zcash Durable Payment Outbox}",
-      "author": "devfola",
-      "created_at": "2026-10-21T01:19:03Z",
-      "updated_at": "2026-10-26T10:23:24Z",
-      "closed_at": "2026-10-26T10:23:24Z",
-      "state": "closed",
-      "status": "process_failure",
-      "labels": [
-        "Closed - Did Not Follow Process"
-      ],
-      "milestones_completed": 0,
-      "requested_amount": null,
-      "category": "Infrastructure",
-      "url": "https://github.com/ZcashCommunityGrants/zcashcommunitygrants/issues/506",
-      "comments_count": 8
-    },
-    {
-      "issue_number": 505,
-      "title": "Grant Application - Zblind (formerly Zash): free, open-source Zcash education bot and channel in Spanish",
-      "author": "riberasistemas",
-      "created_at": "2026-10-20T12:41:11Z",
-      "updated_at": "2026-11-11T14:08:17Z",
-      "closed_at": "2026-11-11T14:08:17Z",
-      "state": "closed",
-      "status": "declined",
-      "labels": [
-        "\ud83d\udccb Grant Application",
-        "\ud83d\udc40 Ready For ZCG Review",
-        "\u274c Grant Declined"
-      ],
-      "milestones_completed": 0,
-      "requested_amount": null,
-      "category": "Education",
-      "url": "https://github.com/ZcashCommunityGrants/zcashcommunitygrants/issues/505",
-      "comments_count": 8
     }
   ]
 }
