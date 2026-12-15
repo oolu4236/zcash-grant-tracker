@@ -1,20 +1,40 @@
 {
-  "generated_at": "2026-12-07T22:43:38.295702+00:00",
+  "generated_at": "2026-12-15T06:29:10.084593+00:00",
   "period": "weekly",
   "delivery_metrics": {
     "total_grants": 221,
     "status_breakdown": {
-      "open": 31,
-      "completed": 173,
-      "cancelled": 16,
+      "open": 29,
+      "completed": 174,
+      "cancelled": 17,
       "keyholder_veto": 1
     },
     "total_milestones": 919,
-    "paid_milestones": 764,
-    "milestone_delivery_rate": 83.1,
-    "total_usd_committed": 31645745.05,
-    "total_zec_disbursed": 407237.37,
+    "paid_milestones": 770,
+    "milestone_delivery_rate": 83.8,
+    "total_usd_committed": 31642745.05,
+    "total_zec_disbursed": 407386.33,
     "category_breakdown": {
+      "Integration": {
+        "count": 19,
+        "usd": 2888313
+      },
+      "Wallets": {
+        "count": 22,
+        "usd": 3169250
+      },
+      "Non-Wallet Applications": {
+        "count": 18,
+        "usd": 1660461
+      },
+      "Infrastructure": {
+        "count": 40,
+        "usd": 7231696.180000001
+      },
+      "Security": {
+        "count": 2,
+        "usd": 29425
+      },
       "Community": {
         "count": 42,
         "usd": 2076141.18
@@ -26,26 +46,6 @@
       "Dedicated Resource": {
         "count": 7,
         "usd": 1316478
-      },
-      "Non-Wallet Applications": {
-        "count": 18,
-        "usd": 1660461
-      },
-      "Infrastructure": {
-        "count": 40,
-        "usd": 7231696.180000001
-      },
-      "Integration": {
-        "count": 19,
-        "usd": 2888313
-      },
-      "Security": {
-        "count": 2,
-        "usd": 29425
-      },
-      "Wallets": {
-        "count": 22,
-        "usd": 3172250
       },
       "Event Sponsorship": {
         "count": 16,
@@ -78,13 +78,13 @@
     }
   },
   "stalled_grants": {
-    "count": 14,
+    "count": 12,
     "threshold_days": 60,
     "grants": [
       {
-        "grant": "Upstream enhancements to librustzcash",
-        "grantee": "ChainSafe",
-        "usd": 16800,
+        "grant": "Block explorer + Testnet infrastructure 2026-27",
+        "grantee": "Cacho",
+        "usd": 5000,
         "milestones": 1,
         "milestones_paid": 0,
         "last_paid": null,
@@ -104,20 +104,9 @@
         "note": "approved but never paid"
       },
       {
-        "grant": "Konclave: taking the viewing key off the coordinator",
-        "grantee": "DeegaLabs",
-        "usd": 18000,
-        "milestones": 3,
-        "milestones_paid": 0,
-        "last_paid": null,
-        "days_since_payment": null,
-        "completion_pct": 0,
-        "note": "approved but never paid"
-      },
-      {
-        "grant": "Block explorer + Testnet infrastructure 2026-27",
-        "grantee": "Cacho",
-        "usd": 5000,
+        "grant": "Upstream enhancements to librustzcash",
+        "grantee": "ChainSafe",
+        "usd": 16800,
         "milestones": 1,
         "milestones_paid": 0,
         "last_paid": null,
@@ -154,18 +143,8 @@
         "milestones": 7,
         "milestones_paid": 5,
         "last_paid": "2026-04-08",
-        "days_since_payment": 243,
+        "days_since_payment": 251,
         "completion_pct": 71.4
-      },
-      {
-        "grant": "Bootstrapped and deterministic builds a la StageX",
-        "grantee": "Distrust.co",
-        "usd": 48000,
-        "milestones": 3,
-        "milestones_paid": 2,
-        "last_paid": "2026-04-21",
-        "days_since_payment": 230,
-        "completion_pct": 66.7
       },
       {
         "grant": "Zaino Completion",
@@ -174,7 +153,7 @@
         "milestones": 3,
         "milestones_paid": 2,
         "last_paid": "2026-05-20",
-        "days_since_payment": 201,
+        "days_since_payment": 209,
         "completion_pct": 66.7
       },
       {
@@ -184,18 +163,8 @@
         "milestones": 4,
         "milestones_paid": 1,
         "last_paid": "2026-05-28",
-        "days_since_payment": 193,
+        "days_since_payment": 201,
         "completion_pct": 25.0
-      },
-      {
-        "grant": "Feature Branch Testnet and Compatible Developer Tooling",
-        "grantee": "QEDIT",
-        "usd": 455000,
-        "milestones": 10,
-        "milestones_paid": 1,
-        "last_paid": "2026-06-22",
-        "days_since_payment": 168,
-        "completion_pct": 10.0
       },
       {
         "grant": "ELLIPAL Zcash Ironwood Shielded Transaction Support",
@@ -204,7 +173,7 @@
         "milestones": 5,
         "milestones_paid": 2,
         "last_paid": "2026-09-18",
-        "days_since_payment": 80,
+        "days_since_payment": 88,
         "completion_pct": 40.0
       },
       {
@@ -214,7 +183,7 @@
         "milestones": 3,
         "milestones_paid": 2,
         "last_paid": "2026-09-27",
-        "days_since_payment": 71,
+        "days_since_payment": 79,
         "completion_pct": 66.7
       },
       {
@@ -224,23 +193,96 @@
         "milestones": 8,
         "milestones_paid": 2,
         "last_paid": "2026-10-01",
-        "days_since_payment": 67,
+        "days_since_payment": 75,
         "completion_pct": 25.0
+      },
+      {
+        "grant": "Zcash T\u00fcrkiye University Tour 2026 \u2014 ZCG",
+        "grantee": "Batuhan",
+        "usd": 27000,
+        "milestones": 2,
+        "milestones_paid": 1,
+        "last_paid": "2026-10-09",
+        "days_since_payment": 67,
+        "completion_pct": 50.0
       }
     ]
   },
   "recent_payments": {
-    "count": 36,
+    "count": 40,
     "period_days": 30,
     "payments": [
       {
-        "recipient": "readymouse",
-        "project": "ZECsy Community Building: 12 Months of Zcash on the Ground [Revised]",
+        "recipient": "0xramp Labs",
+        "project": "0xramp: ZEC payments and wallet integrations",
+        "type": "grant_milestone",
+        "milestone": "2",
+        "amount_usd": 9375,
+        "paid_date": "2026-12-13",
+        "category": "Integration"
+      },
+      {
+        "recipient": "DeegaLabs",
+        "project": "Konclave: taking the viewing key off the coordinator",
+        "type": "grant_milestone",
+        "milestone": "1",
+        "amount_usd": 4000,
+        "paid_date": "2026-12-11",
+        "category": "Wallets"
+      },
+      {
+        "recipient": "Least Authority",
+        "project": "Zcash Ecosystem Security Lead",
+        "type": "ic_payment",
+        "milestone": "",
+        "amount_usd": 18121.32,
+        "paid_date": "2026-12-09",
+        "category": "Audits"
+      },
+      {
+        "recipient": "Distrust.co",
+        "project": "Bootstrapped and deterministic builds a la StageX",
         "type": "grant_milestone",
         "milestone": "3",
-        "amount_usd": 45833,
-        "paid_date": "2026-12-03",
-        "category": "Community"
+        "amount_usd": 5000,
+        "paid_date": "2026-12-09",
+        "category": "Non-Wallet Applications"
+      },
+      {
+        "recipient": "Hanh",
+        "project": "Maintenance and Improvements to Coin Voting",
+        "type": "grant_milestone",
+        "milestone": "11",
+        "amount_usd": 26000,
+        "paid_date": "2026-12-07",
+        "category": "Non-Wallet Applications"
+      },
+      {
+        "recipient": "QEDIT",
+        "project": "Feature Branch Testnet and Compatible Developer Tooling",
+        "type": "grant_milestone",
+        "milestone": "1",
+        "amount_usd": 62500,
+        "paid_date": "2026-12-07",
+        "category": "Infrastructure"
+      },
+      {
+        "recipient": "ZcashMe, Inc.",
+        "project": "Zcash Network School Kazakhstan",
+        "type": "grant_milestone",
+        "milestone": "2",
+        "amount_usd": 4285,
+        "paid_date": "2026-12-07",
+        "category": "Security"
+      },
+      {
+        "recipient": "FPF",
+        "project": "",
+        "type": "reimbursement",
+        "milestone": "",
+        "amount_usd": 4450,
+        "paid_date": "2026-12-04",
+        "category": ""
       },
       {
         "recipient": "Zcash Espa\u00f1ol",
@@ -248,6 +290,15 @@
         "type": "grant_milestone",
         "milestone": "11",
         "amount_usd": 8925,
+        "paid_date": "2026-12-03",
+        "category": "Community"
+      },
+      {
+        "recipient": "readymouse",
+        "project": "ZECsy Community Building: 12 Months of Zcash on the Ground [Revised]",
+        "type": "grant_milestone",
+        "milestone": "3",
+        "amount_usd": 45833,
         "paid_date": "2026-12-03",
         "category": "Community"
       },
@@ -279,24 +330,6 @@
         "category": "Dedicated Resource"
       },
       {
-        "recipient": "GGuy",
-        "project": "",
-        "type": "monthly",
-        "milestone": "",
-        "amount_usd": 9199.88,
-        "paid_date": "2026-11-30",
-        "category": ""
-      },
-      {
-        "recipient": "Artkor",
-        "project": "",
-        "type": "monthly",
-        "milestone": "",
-        "amount_usd": 9199.88,
-        "paid_date": "2026-11-30",
-        "category": ""
-      },
-      {
         "recipient": "Zerodartz",
         "project": "",
         "type": "monthly",
@@ -324,6 +357,24 @@
         "category": ""
       },
       {
+        "recipient": "GGuy",
+        "project": "",
+        "type": "monthly",
+        "milestone": "",
+        "amount_usd": 9199.88,
+        "paid_date": "2026-11-30",
+        "category": ""
+      },
+      {
+        "recipient": "Artkor",
+        "project": "",
+        "type": "monthly",
+        "milestone": "",
+        "amount_usd": 9199.88,
+        "paid_date": "2026-11-30",
+        "category": ""
+      },
+      {
         "recipient": "RED.DEV INC",
         "project": "Red Bridge Launch",
         "type": "ic_payment",
@@ -340,78 +391,6 @@
         "amount_usd": 6400,
         "paid_date": "2026-11-30",
         "category": "Integration"
-      },
-      {
-        "recipient": "Zcash Brazil",
-        "project": "Zcash Brazil 2026",
-        "type": "grant_milestone",
-        "milestone": "Event Reimbursement",
-        "amount_usd": 2999,
-        "paid_date": "2026-11-30",
-        "category": "Community"
-      },
-      {
-        "recipient": "1337bytes",
-        "project": "BTCPayServer Multi-Store GraphQL Client",
-        "type": "grant_milestone",
-        "milestone": "2",
-        "amount_usd": 8400,
-        "paid_date": "2026-11-30",
-        "category": "Non-Wallet Applications"
-      },
-      {
-        "recipient": "ZcashArabia",
-        "project": "Zcash Arabia (August to December 2026)",
-        "type": "grant_milestone",
-        "milestone": "4",
-        "amount_usd": 4000,
-        "paid_date": "2026-11-30",
-        "category": "Education"
-      },
-      {
-        "recipient": "Zcash Brazil",
-        "project": "Zcash Brazil 2026",
-        "type": "grant_milestone",
-        "milestone": "11",
-        "amount_usd": 21833,
-        "paid_date": "2026-11-30",
-        "category": "Community"
-      },
-      {
-        "recipient": "ZcashMe, Inc.",
-        "project": "Zcash Name Service",
-        "type": "grant_milestone",
-        "milestone": "7",
-        "amount_usd": 4000,
-        "paid_date": "2026-11-26",
-        "category": "Infrastructure"
-      },
-      {
-        "recipient": "ZcashMe, Inc.",
-        "project": "Zcash Name Service",
-        "type": "grant_milestone",
-        "milestone": "8",
-        "amount_usd": 2000,
-        "paid_date": "2026-11-26",
-        "category": "Infrastructure"
-      },
-      {
-        "recipient": "Connaugh",
-        "project": "24 Videos @zkMarketer",
-        "type": "grant_milestone",
-        "milestone": "1",
-        "amount_usd": 20000,
-        "paid_date": "2026-11-26",
-        "category": "Education"
-      },
-      {
-        "recipient": "Nym Technologies",
-        "project": "The Nym mixnet for Network Privacy for Zcash",
-        "type": "grant_milestone",
-        "milestone": "4",
-        "amount_usd": 25000,
-        "paid_date": "2026-11-25",
-        "category": "Integration"
       }
     ]
   },
@@ -419,11 +398,11 @@
     {
       "recipient": "QEDIT",
       "total_usd": 5982968,
-      "total_zec": 136672.85536,
-      "usd_paid": 5755468,
+      "total_zec": 136756.32536,
+      "usd_paid": 5817968,
       "grants": 10,
-      "payments": 50,
-      "last_paid": "2026-06-22"
+      "payments": 51,
+      "last_paid": "2026-12-07"
     },
     {
       "recipient": "Zcash Open Development Lab (ZODL)",
@@ -446,11 +425,11 @@
     {
       "recipient": "Hanh",
       "total_usd": 1705030.74,
-      "total_zec": 34219.871883,
-      "usd_paid": 1653030.74,
+      "total_zec": 34254.593883,
+      "usd_paid": 1679030.74,
       "grants": 13,
-      "payments": 48,
-      "last_paid": "2026-11-05"
+      "payments": 49,
+      "last_paid": "2026-12-07"
     },
     {
       "recipient": "Taylor Hornby",
@@ -509,21 +488,21 @@
   ],
   "meeting_activity": {
     "meetings_analyzed": 10,
-    "total_views": 3641,
-    "avg_views": 364.1,
-    "total_replies": 18,
+    "total_views": 3504,
+    "avg_views": 350.4,
+    "total_replies": 17,
     "total_decisions_extracted": 311,
-    "most_recent": "Zcash Community Grants Meeting Minutes 11/9/2026",
-    "most_recent_date": "11/9/2026"
+    "most_recent": "Zcash Community Grants (ZCG) Meeting Minutes 12/8/2026",
+    "most_recent_date": "12/8/2026"
   },
   "github_issue_stats": {
     "total_issues": 95,
     "status_breakdown": {
-      "under_review": 31,
-      "unknown": 9,
-      "process_failure": 9,
-      "declined": 44,
-      "approved": 2
+      "unknown": 12,
+      "under_review": 28,
+      "process_failure": 11,
+      "declined": 43,
+      "approved": 1
     }
   }
 }
