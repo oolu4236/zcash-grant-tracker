@@ -1,4 +1,4 @@
-## 📊 Zcash Grant Health Report — Week of December 15, 2026
+## 📊 Zcash Grant Health Report — Week of December 21, 2026
 
 *Automated accountability tracking for ZCG and CDRGP grants. All data sourced from [OpenZcash](https://openzcash.org/zcg), [GitHub](https://github.com/ZcashCommunityGrants/zcashcommunitygrants), and [ZCG meeting minutes](https://forum.zcashcommunity.com/c/grants/zomg-updates/34).*
 
@@ -10,18 +10,18 @@
 |---|---|
 | Total grants tracked | 221 |
 | Total USD committed | $31.6M |
-| Total ZEC disbursed | 407,386 ZEC |
-| Milestone delivery rate | 83.8% |
-| Milestones paid / total | 770 / 919 |
+| Total ZEC disbursed | 407,394 ZEC |
+| Milestone delivery rate | 84.0% |
+| Milestones paid / total | 772 / 919 |
 | Stalled grants (>60 days) | 12 |
-| Payments last 30 days | 40 |
+| Payments last 30 days | 38 |
 
 ### Grant Status Breakdown
 
 | Status | Count |
 |---|---|
-| completed | 174 |
-| open | 29 |
+| completed | 175 |
+| open | 28 |
 | cancelled | 17 |
 | keyholder_veto | 1 |
 
@@ -56,33 +56,33 @@
 | Upstream enhancements to librustzcash | ChainSafe | $16,800 | 0% (0/1) | never paid (approved but never paid) | — |
 | Colosseum | Crypto World's Fair | Zcash Track | Colosseum | $150,000 | 0% (0/1) | never paid (approved but never paid) | — |
 | Constant-Time Hardening and Explicit Timing S | Eryx | $10,000 | 0% (0/2) | never paid (approved but never paid) | — |
-| Zcash-Avalanche Elastic Subnet Bridge | RedDev | $210,433 | 71.4% (5/7) | 251 | — |
-| Zaino Completion | Zingo Labs | $151,240 | 66.7% (2/3) | 209 | — |
-| OneKey Zcash Hardware Support with Unified Wa | OneKey | $45,000 | 25.0% (1/4) | 201 | — |
-| ELLIPAL Zcash Ironwood Shielded Transaction S | ELLIPAL | $95,000 | 40.0% (2/5) | 88 | — |
-| Offensive Security | Phillip Williams | $88,000 | 66.7% (2/3) | 79 | — |
-| Zcash WalletConnect Integration | Noir Wallet | $50,000 | 25.0% (2/8) | 75 | — |
-| Zcash Türkiye University Tour 2026 — ZCG | Batuhan | $27,000 | 50.0% (1/2) | 67 | — |
+| Zcash-Avalanche Elastic Subnet Bridge | RedDev | $210,433 | 71.4% (5/7) | 257 | — |
+| Zaino Completion | Zingo Labs | $151,240 | 66.7% (2/3) | 215 | — |
+| OneKey Zcash Hardware Support with Unified Wa | OneKey | $45,000 | 25.0% (1/4) | 207 | — |
+| ELLIPAL Zcash Ironwood Shielded Transaction S | ELLIPAL | $95,000 | 40.0% (2/5) | 94 | — |
+| Offensive Security | Phillip Williams | $88,000 | 66.7% (2/3) | 85 | — |
+| Zcash WalletConnect Integration | Noir Wallet | $50,000 | 25.0% (2/8) | 81 | — |
+| Zcash Türkiye University Tour 2026 — ZCG | Batuhan | $27,000 | 50.0% (1/2) | 73 | — |
 
 ### 💰 Recent Payments (Last 30 Days)
 
 | Project | Recipient | Type | Amount | Date |
 |---|---|---|---|---|
+| Red Bridge Launch | Chainsafe | ic_payment | $4,000 | 2026-12-20 |
+|  | FPF | reimbursement | $12,669 | 2026-12-17 |
+| Zcash Privacy & Adoption in Two Bol | BlockivIA | grant_milestone | $375 | 2026-12-17 |
+| Zcash Ghana (October 2026 - Decembe | ZcashGH | grant_milestone | $4,200 | 2026-12-15 |
 | 0xramp: ZEC payments and wallet int | 0xramp Labs | grant_milestone | $9,375 | 2026-12-13 |
 | Konclave: taking the viewing key of | DeegaLabs | grant_milestone | $4,000 | 2026-12-11 |
 | Zcash Ecosystem Security Lead | Least Authority | ic_payment | $18,121 | 2026-12-09 |
 | Bootstrapped and deterministic buil | Distrust.co | grant_milestone | $5,000 | 2026-12-09 |
-| Maintenance and Improvements to Coi | Hanh | grant_milestone | $26,000 | 2026-12-07 |
 | Feature Branch Testnet and Compatib | QEDIT | grant_milestone | $62,500 | 2026-12-07 |
 | Zcash Network School Kazakhstan | ZcashMe, Inc. | grant_milestone | $4,285 | 2026-12-07 |
+| Maintenance and Improvements to Coi | Hanh | grant_milestone | $26,000 | 2026-12-07 |
 |  | FPF | reimbursement | $4,450 | 2026-12-04 |
 | Zcash Global en Español 2026 | Zcash Español | grant_milestone | $8,925 | 2026-12-03 |
 | ZECsy Community Building: 12 Months | readymouse | grant_milestone | $45,833 | 2026-12-03 |
 | ZecHub 2026 | ZecHub | grant_milestone | $31,360 | 2026-12-02 |
-| Zcash Community Media Infrastructur | ZK AV Club | grant_milestone | $16,383 | 2026-12-01 |
-| Pretty Good Policy for Zcash | Pretty Good Policy f | grant_milestone | $158,750 | 2026-12-01 |
-|  | Zerodartz | monthly | $9,200 | 2026-11-30 |
-|  | PGP for Crypto (Paul | monthly | $9,200 | 2026-11-30 |
 | *...and 5 more* | | | | |
 
 ### 🏆 Top 10 Grant Recipients (All Time)
@@ -103,7 +103,7 @@
 ### 📋 Recent ZCG Meeting Activity
 
 - Meetings analyzed: 10
-- Average views per minutes post: 350.4
+- Average views per minutes post: 368.1
 - Total community replies: 17
 - Most recent: Zcash Community Grants (ZCG) Meeting Minutes 12/8/2026
 
