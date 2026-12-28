@@ -1,4 +1,4 @@
-## 📊 Zcash Grant Health Report — Week of December 21, 2026
+## 📊 Zcash Grant Health Report — Week of December 28, 2026
 
 *Automated accountability tracking for ZCG and CDRGP grants. All data sourced from [OpenZcash](https://openzcash.org/zcg), [GitHub](https://github.com/ZcashCommunityGrants/zcashcommunitygrants), and [ZCG meeting minutes](https://forum.zcashcommunity.com/c/grants/zomg-updates/34).*
 
@@ -8,20 +8,20 @@
 
 | Metric | Value |
 |---|---|
-| Total grants tracked | 221 |
-| Total USD committed | $31.6M |
-| Total ZEC disbursed | 407,394 ZEC |
-| Milestone delivery rate | 84.0% |
-| Milestones paid / total | 772 / 919 |
-| Stalled grants (>60 days) | 12 |
-| Payments last 30 days | 38 |
+| Total grants tracked | 224 |
+| Total USD committed | $31.8M |
+| Total ZEC disbursed | 407,441 ZEC |
+| Milestone delivery rate | 83.3% |
+| Milestones paid / total | 774 / 929 |
+| Stalled grants (>60 days) | 13 |
+| Payments last 30 days | 33 |
 
 ### Grant Status Breakdown
 
 | Status | Count |
 |---|---|
-| completed | 175 |
-| open | 28 |
+| completed | 176 |
+| open | 30 |
 | cancelled | 17 |
 | keyholder_veto | 1 |
 
@@ -29,12 +29,12 @@
 
 | Category | Grants | USD Committed |
 |---|---|---|
-| Infrastructure | 40 | $7.2M |
+| Infrastructure | 42 | $7.3M |
 | Research & Development | 19 | $6.5M |
 | Wallets | 22 | $3.2M |
 | Zcash Protocol Extension | 4 | $3.1M |
 | Integration | 19 | $2.9M |
-| Community | 42 | $2.1M |
+| Community | 43 | $2.1M |
 | Non-Wallet Applications | 18 | $1.7M |
 | Dedicated Resource | 7 | $1.3M |
 | Media | 12 | $1.2M |
@@ -51,23 +51,28 @@
 
 | Grant | Grantee | Committed | Progress | Days Silent | Grantee Response |
 |---|---|---|---|---|---|
-| Block explorer + Testnet infrastructure 2026- | Cacho | $5,000 | 0% (0/1) | never paid (approved but never paid) | — |
-| Bitcoin Takeover Podcast | Vlad Costea | $11,000 | 0% (0/2) | never paid (approved but never paid) | — |
-| Upstream enhancements to librustzcash | ChainSafe | $16,800 | 0% (0/1) | never paid (approved but never paid) | — |
 | Colosseum | Crypto World's Fair | Zcash Track | Colosseum | $150,000 | 0% (0/1) | never paid (approved but never paid) | — |
+| Create-zcash-app + Builders Portal( An Onramp | Zcash Builder | $26,400 | 0% (0/5) | never paid (approved but never paid) | — |
+| Zaino Maintenance and Development (Umbriel Sy | Umbriel Systems Ltd | $63,360 | 0% (0/3) | never paid (approved but never paid) | — |
+| Block explorer + Testnet infrastructure 2026- | Cacho | $5,000 | 0% (0/1) | never paid (approved but never paid) | — |
+| Upstream enhancements to librustzcash | ChainSafe | $16,800 | 0% (0/1) | never paid (approved but never paid) | — |
+| Bitcoin Takeover Podcast | Vlad Costea | $11,000 | 0% (0/2) | never paid (approved but never paid) | — |
 | Constant-Time Hardening and Explicit Timing S | Eryx | $10,000 | 0% (0/2) | never paid (approved but never paid) | — |
-| Zcash-Avalanche Elastic Subnet Bridge | RedDev | $210,433 | 71.4% (5/7) | 257 | — |
-| Zaino Completion | Zingo Labs | $151,240 | 66.7% (2/3) | 215 | — |
-| OneKey Zcash Hardware Support with Unified Wa | OneKey | $45,000 | 25.0% (1/4) | 207 | — |
-| ELLIPAL Zcash Ironwood Shielded Transaction S | ELLIPAL | $95,000 | 40.0% (2/5) | 94 | — |
-| Offensive Security | Phillip Williams | $88,000 | 66.7% (2/3) | 85 | — |
-| Zcash WalletConnect Integration | Noir Wallet | $50,000 | 25.0% (2/8) | 81 | — |
-| Zcash Türkiye University Tour 2026 — ZCG | Batuhan | $27,000 | 50.0% (1/2) | 73 | — |
+| Zcash-Avalanche Elastic Subnet Bridge | RedDev | $210,433 | 71.4% (5/7) | 264 | — |
+| Zaino Completion | Zingo Labs | $151,240 | 66.7% (2/3) | 222 | — |
+| OneKey Zcash Hardware Support with Unified Wa | OneKey | $45,000 | 25.0% (1/4) | 214 | — |
+| ELLIPAL Zcash Ironwood Shielded Transaction S | ELLIPAL | $95,000 | 40.0% (2/5) | 101 | — |
+| Zcash WalletConnect Integration | Noir Wallet | $50,000 | 25.0% (2/8) | 88 | — |
+| Zcash Türkiye University Tour 2026 — ZCG | Batuhan | $27,000 | 50.0% (1/2) | 80 | — |
 
 ### 💰 Recent Payments (Last 30 Days)
 
 | Project | Recipient | Type | Amount | Date |
 |---|---|---|---|---|
+|  | FPF | reimbursement | $7,681 | 2026-12-24 |
+| Offensive Security | Offensive Security C | grant_milestone | $28,000 | 2026-12-23 |
+| Defi Strategist | Rigved | ic_payment | $6,400 | 2026-12-22 |
+| Zecmap The Global Map Of Businesses | Zecmap | grant_milestone | $5,000 | 2026-12-21 |
 | Red Bridge Launch | Chainsafe | ic_payment | $4,000 | 2026-12-20 |
 |  | FPF | reimbursement | $12,669 | 2026-12-17 |
 | Zcash Privacy & Adoption in Two Bol | BlockivIA | grant_milestone | $375 | 2026-12-17 |
@@ -76,13 +81,9 @@
 | Konclave: taking the viewing key of | DeegaLabs | grant_milestone | $4,000 | 2026-12-11 |
 | Zcash Ecosystem Security Lead | Least Authority | ic_payment | $18,121 | 2026-12-09 |
 | Bootstrapped and deterministic buil | Distrust.co | grant_milestone | $5,000 | 2026-12-09 |
+| Maintenance and Improvements to Coi | Hanh | grant_milestone | $26,000 | 2026-12-07 |
 | Feature Branch Testnet and Compatib | QEDIT | grant_milestone | $62,500 | 2026-12-07 |
 | Zcash Network School Kazakhstan | ZcashMe, Inc. | grant_milestone | $4,285 | 2026-12-07 |
-| Maintenance and Improvements to Coi | Hanh | grant_milestone | $26,000 | 2026-12-07 |
-|  | FPF | reimbursement | $4,450 | 2026-12-04 |
-| Zcash Global en Español 2026 | Zcash Español | grant_milestone | $8,925 | 2026-12-03 |
-| ZECsy Community Building: 12 Months | readymouse | grant_milestone | $45,833 | 2026-12-03 |
-| ZecHub 2026 | ZecHub | grant_milestone | $31,360 | 2026-12-02 |
 | *...and 5 more* | | | | |
 
 ### 🏆 Top 10 Grant Recipients (All Time)
@@ -103,9 +104,9 @@
 ### 📋 Recent ZCG Meeting Activity
 
 - Meetings analyzed: 10
-- Average views per minutes post: 368.1
-- Total community replies: 17
-- Most recent: Zcash Community Grants (ZCG) Meeting Minutes 12/8/2026
+- Average views per minutes post: 375.3
+- Total community replies: 19
+- Most recent: Zcash Community Grants Meeting Minutes 12/21/2026
 
 ---
 
